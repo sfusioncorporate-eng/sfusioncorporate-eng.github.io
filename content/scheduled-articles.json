@@ -6069,5 +6069,120 @@
       "fact_check": "28.11.2026 прочитаны свежие GitHub-правила и архив. Iphan и государственные архивные карточки открыты; PDF BNDES получен прямым HTTP 200, прочитана с. 20 (21-я PDF). Полный индексированный текст первичного объявления полиции от 18.11.2026 получен поиском; прямое открытие вернуло тайм-аут/503, поэтому доступ в реальном времени не утверждается. Даты 19–22.11 явно отнесены к прошлому. Последние объявления искались с фильтром свежести; отсутствие новой находки не выдано за подтверждение открытия.",
       "image_provenance": "Четыре самостоятельные фотореалистичные иллюстрации 16:9 встроенным image_gen; каждая осмотрена отдельно. Четвёртая исправлена тем же инструментом после обнаружения узнаваемого постороннего ландшафта. Не документальные изображения Эрсилиу-Лус, других мостов, набережных и текущих проходов; не инженерные схемы. Никаких коллажей или сеток."
     }
+  },
+  {
+    "slug": "ananas-braziliya-vybor-po-kozhure",
+    "slot_id": "2026-11-28-evening",
+    "title": "Как выбрать ананас в Бразилии: почему нельзя ориентироваться только на цвет",
+    "description": "Чем отличаются ананасы со светлой и жёлтой мякотью, какие повреждения проверить у прилавка и почему ожидание дома не добавит сладости.",
+    "section": "Быт и покупки",
+    "youtube_only_cta": true,
+    "blocks": [
+      {
+        "heading": "Зелёная кожура ещё не повод откладывать плод",
+        "alt": "Целый ананас с зеленоватой кожурой на прилавке; иллюстративная сцена",
+        "paragraphs": [
+          "Представьте: в магазине в Бразилии лежат зеленоватые ананасы, а вы ищете самый жёлтый, чтобы наверняка купить сладкий. Рядом другой покупатель берёт почти зелёный плод. Кто угадал? По одному цвету ответить нельзя: окраска кожуры не даёт надёжного представления о вкусе.",
+          "У бразильского ананаса важно разделить три вопроса: какой это сорт, достаточно ли развит плод и сохранился ли он без повреждений. Тогда выбор перестаёт зависеть от одного «секретного признака». Начать стоит с названия на ценнике, затем осмотреть сам фрукт.",
+          "В памятке CEAGESP, компании, управляющей оптовыми рынками и складами в штате Сан-Паулу, объясняется: цвет кожуры зависит от условий выращивания, сезона и времени сбора. Поэтому правило «полностью жёлтый — значит лучший» слишком грубое. Одинаковая окраска у двух разных партий не обещает одинакового результата.",
+          "Ещё важнее не рассчитывать на сладость, которая появится позже. В материалах Embrapa, бразильской корпорации сельскохозяйственных исследований, подчёркивается: ананас не дозревает удовлетворительно после сбора. Покупать явно недоразвитый плод с мыслью «полежит на кухне» — ненадёжный план."
+        ],
+        "image": "ananas-braziliya-vybor-po-kozhure-1"
+      },
+      {
+        "heading": "Светлая и жёлтая мякоть могут быть нормой",
+        "alt": "Разрезанный вдоль ананас со светлой мякотью на доске; иллюстрация",
+        "paragraphs": [
+          "На бразильском ценнике ананас называется abacaxi — «ананас». После этого слова может стоять Pérola, буквально «жемчужина»: это название сорта. У него обычно более вытянутый, цилиндрический или конический плод и светлая, жемчужно-белая мякоть. Белёсый цвет внутри сам по себе не означает, что фрукт сняли слишком рано.",
+          "Другая встречающаяся в торговле группа — Havaí, «гавайский», также обозначаемая Smooth Cayenne. В справочнике CEAGESP её плоды описаны как цилиндрические, бочкообразные, с жёлтой мякотью. Эти названия полезны именно для сопоставления покупки: запомнить, что понравилось, проще по сорту, чем по фотографии кожуры.",
+          "Есть и Gold, «золотой», или MD-2: в том же справочнике для него указана золотисто-жёлтая мякоть. Это уже третий пример, почему ожидать от всех бразильских ананасов одного цвета и одной формы неудобно. При этом по оттенку мякоти нельзя выставить плоду оценку сладости.",
+          "Если на ценнике написано только общее название, уточните сорт у продавца. Если он неизвестен, так и оставьте это неизвестным: внешнее сходство не заменяет маркировку. Для первой покупки разумнее взять один плод, чем сразу несколько на основании чужого обещания о «самом сладком сорте»."
+        ],
+        "image": "ananas-braziliya-vybor-po-kozhure-2"
+      },
+      {
+        "heading": "Осмотрите основание и бока, не выдёргивая листья",
+        "alt": "Крупный план целой кожуры и основания ананаса без повреждений",
+        "paragraphs": [
+          "Следующий шаг — состояние конкретного ананаса. Поверните его так, чтобы увидеть основание, бока и участок под короной листьев. Ищите глубокие повреждения, обнажённую мякоть, участки гнили и заметную потерю плотности. В фотосправочнике качества CEAGESP эти признаки рассматриваются отдельно от цвета.",
+          "Не нужно сильно сжимать плод или ковырять кожуру. Достаточно бережного осмотра и лёгкого прикосновения, если правила магазина это позволяют. Выраженно мягкий участок — повод выбрать другой экземпляр, а не объяснять его тем, что ананас особенно сладкий.",
+          "Обратите внимание и на посторонний запах. В справочнике CEAGESP отсутствие несвойственных продукту запахов входит в требования к качеству. Проверка помогает отсеять сомнительную покупку, но сила аромата не измеряет содержание сахара. Красивые листья тоже не отменяют повреждений внизу.",
+          "Популярный тест с выдёргиванием листа лучше пропустить. Он повреждает товар и не даёт вам измерения сладости. Практический смысл осмотра скромнее: исключить видимые проблемы. У целого плода часть состояния мякоти всё равно остаётся скрытой до разрезания."
+        ],
+        "image": "ananas-braziliya-vybor-po-kozhure-3"
+      },
+      {
+        "heading": "Выбирайте покупку под свой вкус, а не под обещание",
+        "alt": "Нарезанный ананас на белой тарелке в домашней кухне; иллюстративная сцена",
+        "paragraphs": [
+          "Допустим, дома один ананас оказался приятным, а следующий с похожей кожурой — заметно кислее. Это не обязательно значит, что вы забыли какой-то приём выбора. В исследовании ананасов, продававшихся на оптовом рынке Сан-Паулу в 2005–2006 годах, содержание растворимых сухих веществ менялось в зависимости от происхождения и периода поставки. Результаты описывают изученные партии, а не весь сегодняшний рынок.",
+          "Авторы оценивали плоды по нескольким показателям, включая кислотность и содержание растворимых веществ. Для покупателя из этого следует полезное ограничение: сорт и внешний осмотр дают ориентиры, но не заменяют оценку конкретной мякоти. Поэтому обещание «любой плод с такой кожурой будет сладким» стоит воспринимать осторожно.",
+          "Для следующего похода в магазин можно сохранить короткую заметку: сорт с ценника, понравился ли вкус, каким было состояние фрукта. Например: «светлая мякоть, приятная кислинка, хочу такой ещё». Это описание собственного предпочтения после покупки; оно полезнее попытки объявить один сорт лучшим для всех.",
+          "У прилавка достаточно трёх действий: прочитать название, осмотреть целостность и плотность, отказаться от идеи исправить неудачный выбор долгим ожиданием. Зелёный оттенок не должен автоматически пугать, а жёлтый — автоматически убеждать. Покупайте плод в хорошем состоянии и постепенно находите тот вкус, который нравится именно вам."
+        ],
+        "image": "ananas-braziliya-vybor-po-kozhure-4"
+      }
+    ],
+    "cta": {
+      "text": "Больше о жизни в Бразилии — на",
+      "url": "https://www.youtube.com/@geonevazhno",
+      "label": "YouTube-канале «Гео Неважно»"
+    },
+    "sources": [
+      "https://ceagesp.gov.br/wp-content/uploads/2021/01/cartilhasaborabacaxi.pdf",
+      "https://www.infoteca.cnptia.embrapa.br/infoteca/handle/doc/1100126",
+      "https://ceagesp.gov.br/hortiescolha/hortipedia/abacaxi-2/",
+      "https://ceagesp.gov.br/referencial-fotografico/abacaxi-2/",
+      "https://acervodigital.unesp.br/handle/11449/5231?mode=full"
+    ],
+    "source_labels": [
+      "CEAGESP: окраска кожуры и вкус",
+      "Embrapa: сбор и созревание",
+      "CEAGESP: торговые группы и мякоть",
+      "CEAGESP: признаки качества",
+      "Исследование партий на рынке Сан-Паулу"
+    ],
+    "checked_at": "2026-11-28",
+    "editorial_score": 87,
+    "editorial_review": {
+      "scores": {
+        "title": 18,
+        "usefulness_and_local_context": 22,
+        "structure": 17,
+        "clarity": 13,
+        "sources": 9,
+        "youtube_cta": 8
+      },
+      "title_candidates": [
+        "Как выбрать ананас в Бразилии: почему нельзя ориентироваться только на цвет",
+        "Ананасы в Бразилии: что проверить у прилавка помимо жёлтой кожуры",
+        "Зелёный ананас в Бразилии: как оценить плод без обещаний сладости"
+      ],
+      "corrections": [
+        "Убрана гарантия сладости по аромату и листу.",
+        "Исследование 2005–2006 годов явно отделено от сегодняшних партий.",
+        "Не приводятся сроки хранения или лечебные свойства без проверки.",
+        "Сорта и термины перенесены из заголовка внутрь с объяснением."
+      ],
+      "checks": {
+        "four_blocks": true,
+        "verified_primary_sources": true,
+        "no_fake_personal_experience": true,
+        "title_understandable_without_portuguese": true,
+        "youtube_only_cta": true
+      }
+    },
+    "image_prompts": [
+      "Use case: photorealistic-natural. Editorial illustration for a Russian article about choosing pineapple in Brazil. One continuous landscape photo, 16:9, around 1600x900. Close view of a single healthy fresh green-skinned elongated Pérola pineapple with natural crown on a small wooden produce counter, softly blurred generic Brazilian grocery background. Fruit skin intact, subtle green and straw tones, natural daylight, realistic restrained colors and fine botanical texture. No signs, no writing, no brands, no hands. Generic illustrative scene, not a real named store. ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. NO MULTIPLE PANELS.",
+      "Use case: photorealistic-natural. A single full-bleed editorial food photograph in 16:9 about Brazilian pineapples. One freshly halved elongated Pérola pineapple lying lengthwise on a clean wooden kitchen board, creamy nearly white juicy flesh, natural fibrous central core, greenish yellow skin, realistic crown attached to one half. Soft window daylight, quiet ordinary kitchen, natural camera perspective. Botanical accuracy, no exaggerated saturation. No extra fruit varieties, no labels or typography or watermarks, no utensils pointing dangerously. ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. NO MULTIPLE PANELS.",
+      "Use case: photorealistic-natural. One editorial photo, full landscape 16:9 around1600x900. Tight macro-style camera view of the lower side and base of one intact healthy pineapple resting on its side on a produce counter, dry clean firm green-yellow rind with natural pineapple eyes, no oozing, no cuts, no mold, crown extending into gently blurred background. Honest realistic soft daylight, restrained colors. The photo illustrates inspecting rind integrity, not a scientific diagram or named shop. No human, no text, no stickers, no labels, no arrows. ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. NO MULTIPLE PANELS.",
+      "Use case: photorealistic-natural. Single landscape 16:9 editorial food photograph. A small white ceramic plate of freshly cut pale yellow pineapple wedges on an ordinary Brazilian apartment kitchen table, whole pineapple softly blurred in the far background, folded linen napkin, side window daylight, appetizing but honest texture with small irregular fibers and juicy surfaces. Wide calm composition, natural colors, no people, no writing, no brands, no recipe text. Generic illustrative home scene, not personal experience. ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. NO MULTIPLE PANELS."
+    ],
+    "image_provenance": {
+      "generator": "image_gen",
+      "separate_calls": 4,
+      "individually_reviewed": true,
+      "documentary_claim": false
+    }
   }
 ]
