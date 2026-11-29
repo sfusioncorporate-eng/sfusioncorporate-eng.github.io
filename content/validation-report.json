@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-11-28T20:59:34.969287+00:00",
-  "items": 70,
-  "images": 281,
-  "recent_items": 47,
-  "unique_guids": 70,
+  "checked_at": "2026-11-29T12:07:13.448057+00:00",
+  "items": 71,
+  "images": 285,
+  "recent_items": 46,
+  "unique_guids": 71,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/termos-braziliya-kolba-kryshka-nalivanie/",
+      "characters": 5725,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/ananas-braziliya-vybor-po-kozhure/",
       "characters": 5206,
