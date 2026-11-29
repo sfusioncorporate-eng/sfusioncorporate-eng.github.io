@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-11-29T12:07:13.448057+00:00",
-  "items": 71,
-  "images": 285,
-  "recent_items": 46,
-  "unique_guids": 71,
+  "checked_at": "2026-11-29T21:01:16.008771+00:00",
+  "items": 72,
+  "images": 289,
+  "recent_items": 47,
+  "unique_guids": 72,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/ibirapuera-san-paulu-park-muzei-chasy/",
+      "characters": 5380,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/termos-braziliya-kolba-kryshka-nalivanie/",
       "characters": 5725,
