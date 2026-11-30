@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-11-30T12:03:37.889958+00:00",
-  "items": 73,
-  "images": 293,
-  "recent_items": 46,
-  "unique_guids": 73,
+  "checked_at": "2026-11-30T21:00:48.418951+00:00",
+  "items": 74,
+  "images": 297,
+  "recent_items": 47,
+  "unique_guids": 74,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/posuda-braziliya-indukciya-dno-diametr/",
+      "characters": 5508,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/bromelii-braziliya-derevya-voda-rozetki/",
       "characters": 5528,
