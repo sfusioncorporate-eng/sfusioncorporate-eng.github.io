@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-01T12:12:11.965330+00:00",
-  "items": 75,
-  "images": 301,
-  "recent_items": 46,
-  "unique_guids": 75,
+  "checked_at": "2026-12-01T20:59:48.937729+00:00",
+  "items": 76,
+  "images": 305,
+  "recent_items": 47,
+  "unique_guids": 76,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/papayya-braziliya-razmer-zrelost-povrezhdeniya/",
+      "characters": 5244,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/florianopolis-staryy-bereg-tamozhnya-rynok/",
       "characters": 5279,
