@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-01T20:59:48.937729+00:00",
-  "items": 76,
-  "images": 305,
-  "recent_items": 47,
-  "unique_guids": 76,
+  "checked_at": "2026-12-02T12:09:30.488988+00:00",
+  "items": 77,
+  "images": 309,
+  "recent_items": 48,
+  "unique_guids": 77,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/kuritiba-botanicheskiy-sad-oranzhereya-oschuscheniya/",
+      "characters": 5704,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/papayya-braziliya-razmer-zrelost-povrezhdeniya/",
       "characters": 5244,
