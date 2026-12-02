@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-02T12:09:30.488988+00:00",
-  "items": 77,
-  "images": 309,
+  "checked_at": "2026-12-02T21:08:37.285646+00:00",
+  "items": 78,
+  "images": 313,
   "recent_items": 48,
-  "unique_guids": 77,
+  "unique_guids": 78,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/polotentsa-braziliya-razmer-plotnost-sostav/",
+      "characters": 5344,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/kuritiba-botanicheskiy-sad-oranzhereya-oschuscheniya/",
       "characters": 5704,
