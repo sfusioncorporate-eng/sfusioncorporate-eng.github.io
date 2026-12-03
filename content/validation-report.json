@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-02T21:08:37.285646+00:00",
-  "items": 78,
-  "images": 313,
-  "recent_items": 48,
-  "unique_guids": 78,
+  "checked_at": "2026-12-03T11:59:33.240237+00:00",
+  "items": 79,
+  "images": 317,
+  "recent_items": 49,
+  "unique_guids": 79,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/med-braziliya-kristallizatsiya-etiketka/",
+      "characters": 5553,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/polotentsa-braziliya-razmer-plotnost-sostav/",
       "characters": 5344,
