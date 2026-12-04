@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-04T12:01:28.577156+00:00",
-  "items": 81,
-  "images": 325,
+  "checked_at": "2026-12-04T21:09:57.095599+00:00",
+  "items": 82,
+  "images": 329,
   "recent_items": 48,
-  "unique_guids": 81,
+  "unique_guids": 82,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/serrado-braziliya-savanna-derevya-trava/",
+      "characters": 6046,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/keramicheskiy-filtr-braziliya-korpus-element/",
       "characters": 5686,
