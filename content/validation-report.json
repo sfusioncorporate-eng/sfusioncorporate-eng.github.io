@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-11T12:00:53.435665+00:00",
-  "items": 86,
-  "images": 345,
+  "checked_at": "2026-12-11T21:01:28.714360+00:00",
+  "items": 87,
+  "images": 349,
   "recent_items": 44,
-  "unique_guids": 86,
+  "unique_guids": 87,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/pantanal-braziliya-voda-sezony-sever-yug/",
+      "characters": 5262,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/keshyu-braziliya-sochnaya-chast-sok-oreh/",
       "characters": 5422,
