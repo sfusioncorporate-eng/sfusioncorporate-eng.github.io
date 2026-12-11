@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-10T20:59:54.746013+00:00",
-  "items": 85,
-  "images": 341,
+  "checked_at": "2026-12-11T12:00:53.435665+00:00",
+  "items": 86,
+  "images": 345,
   "recent_items": 44,
-  "unique_guids": 85,
+  "unique_guids": 86,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/keshyu-braziliya-sochnaya-chast-sok-oreh/",
+      "characters": 5422,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/konteynery-braziliya-morozilka-mikrovolnovka-kryshka/",
       "characters": 5485,
