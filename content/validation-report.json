@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-18T13:49:15.824791+00:00",
-  "items": 88,
-  "images": 353,
-  "recent_items": 33,
-  "unique_guids": 88,
+  "checked_at": "2026-12-18T20:59:22.609586+00:00",
+  "items": 89,
+  "images": 357,
+  "recent_items": 34,
+  "unique_guids": 89,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/iguasu-braziliya-avtobus-tropa-vodopady/",
+      "characters": 4797,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/kak-vybrat-kokos-v-brazilii/",
       "characters": 4611,
