@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-11T21:01:28.714360+00:00",
-  "items": 87,
-  "images": 349,
-  "recent_items": 44,
-  "unique_guids": 87,
+  "checked_at": "2026-12-18T13:49:15.824791+00:00",
+  "items": 88,
+  "images": 353,
+  "recent_items": 33,
+  "unique_guids": 88,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/kak-vybrat-kokos-v-brazilii/",
+      "characters": 4611,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/pantanal-braziliya-voda-sezony-sever-yug/",
       "characters": 5262,
