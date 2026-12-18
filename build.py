@@ -7,6 +7,7 @@ from pathlib import Path
 import json
 import re
 from PIL import Image
+from factory_storage import SOURCE_NAMES, read_rss, scheduled_articles, write_rss
 
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://sfusioncorporate-eng.github.io'
@@ -17,18 +18,17 @@ def esc(value):
     return escape(str(value), quote=True)
 
 def build():
-    sources = ['new-articles.json', 'more-articles.json', 'final-articles.json', 'scheduled-articles.json']
-    articles = [a for source in sources for a in json.loads((CONTENT/source).read_text())]
+    articles = [a for source in SOURCE_NAMES for a in json.loads((CONTENT/source).read_text())]
+    articles.extend(scheduled_articles(CONTENT))
     state_path = CONTENT/'publication-dates.json'
     dates = json.loads(state_path.read_text()) if state_path.exists() else {}
     now = datetime.now(timezone.utc).replace(microsecond=0)
     for a in articles:
         dates.setdefault(a['slug'], now.isoformat())
     state_path.write_text(json.dumps(dates, ensure_ascii=False, indent=2)+'\n')
-    rss_path = ROOT/'rss.xml'
     legacy_path = CONTENT/'original-item.xml'
     if not legacy_path.exists():
-        legacy_path.write_text(re.search(r'<item>.*?</item>', rss_path.read_text(), re.S).group())
+        legacy_path.write_text(re.search(r'<item>.*?</item>', read_rss(ROOT), re.S).group())
     legacy_item = legacy_path.read_text()
     home = (ROOT/'index.html').read_text()
     before = home.split('<section class="latest"')[0]
@@ -93,7 +93,7 @@ def build():
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
 <channel><title>Гео Неважно — журнал</title><link>{BASE}/</link><description>Истории о повседневной жизни во Флорианополисе, Бразилия.</description><language>ru</language><lastBuildDate>{format_datetime(max(datetime.fromisoformat(d) for d in dates.values()),usegmt=True)}</lastBuildDate><atom:link href="{BASE}/rss.xml" rel="self" type="application/rss+xml"/>
 '''
-    rss_path.write_text(rss_header + '\n'.join(items+[legacy_item]) + '\n</channel></rss>')
+    write_rss(ROOT, rss_header + '\n'.join(items+[legacy_item]) + '\n</channel></rss>')
     locations = [(BASE+'/',max(dates.values()))] + [(BASE+'/articles/'+a['slug']+'/',dates[a['slug']]) for a in articles] + [(BASE+'/articles/raion-u-okeana-arenda/','2026-10-04T15:55:34+00:00')]
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{url}</loc><lastmod>{date}</lastmod></url>' for url,date in locations)+'</urlset>')
     (CONTENT/'article-stats.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2)+'\n')

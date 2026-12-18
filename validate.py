@@ -12,6 +12,7 @@ import sys
 import xml.etree.ElementTree as ET
 from lxml import html
 from PIL import Image
+from factory_storage import SOURCE_NAMES, read_rss, scheduled_articles
 
 ROOT = Path(__file__).resolve().parent
 BASE = 'https://sfusioncorporate-eng.github.io'
@@ -20,19 +21,22 @@ ALLOWED = {'p','a','b','i','u','s','h1','h2','h3','h4','blockquote','ul','ol','l
 
 def check():
     # Owner rule: social CTA points only to the confirmed YouTube channel.
-    for source in ['new-articles.json', 'more-articles.json', 'final-articles.json', 'scheduled-articles.json']:
-        for article in json.loads((ROOT/'content'/source).read_text()):
-            cta = article.get('cta')
-            if cta:
-                assert cta['url'] == 'https://www.youtube.com/@geonevazhno', 'CTA must point to the confirmed YouTube channel'
-    for path in [ROOT/'rss.xml', ROOT/'index.html', *ROOT.glob('articles/*/index.html')]:
-        text = path.read_text().lower()
-        assert not any(term in text for term in ['instagram', 'facebook', 'инстаграм', 'фейсбук']), f'Forbidden social promotion: {path}'
-    scheduled = json.loads((ROOT/'content/scheduled-articles.json').read_text())
+    content = ROOT/'content'
+    scheduled = scheduled_articles(content)
+    articles = [a for source in SOURCE_NAMES for a in json.loads((content/source).read_text())]
+    for article in articles + scheduled:
+        cta = article.get('cta')
+        if cta:
+            assert cta['url'] == 'https://www.youtube.com/@geonevazhno', 'CTA must point to the confirmed YouTube channel'
+    rss = read_rss(ROOT)
+    documents = [(ROOT/'rss.xml', rss)]
+    documents.extend((path, path.read_text()) for path in [ROOT/'index.html', *ROOT.glob('articles/*/index.html')])
+    for path, text in documents:
+        assert not any(term in text.lower() for term in ['instagram', 'facebook', 'инстаграм', 'фейсбук']), f'Forbidden social promotion: {path}'
     slots = [a['slot_id'] for a in scheduled]
     assert len(slots) == len(set(slots)), 'Duplicate publication slot'
     assert all(len(a['blocks']) == 4 for a in scheduled)
-    feed = ET.parse(ROOT/'rss.xml')
+    feed = ET.fromstring(rss)
     items = feed.findall('./channel/item')
     assert 10 <= len(items) <= 500, f'Unexpected item count: {len(items)}'
     guids = [i.findtext('guid') for i in items]
@@ -107,7 +111,8 @@ def check():
                 path = urlparse(url).path.lstrip('/')
                 if not path or path.endswith('/'):
                     path += 'index.html'
-                assert data == (ROOT/path).read_bytes(), f'Deployed content differs: {url}'
+                expected = rss.encode('utf-8') if path == 'rss.xml' else (ROOT/path).read_bytes()
+                assert data == expected, f'Deployed content differs: {url}'
                 return {'url':url,'status':response.status,'bytes':len(data)}
         with ThreadPoolExecutor(max_workers=4) as pool:
             live_results = list(pool.map(fetch,sorted(urls)))
