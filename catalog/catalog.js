@@ -24,7 +24,10 @@
     const seen = new Set();
     for (const item of xml.querySelectorAll("channel > item")) {
       const link = sameSite(text(item, "link"), "/articles/");
-      const cover = sameSite(item.querySelector("enclosure")?.getAttribute("url"), "/assets/articles/");
+      const coverValue = item.querySelector("enclosure")?.getAttribute("url");
+      const legacyCover = sameSite(coverValue, "/assets/cover.jpg");
+      const cover = sameSite(coverValue, "/assets/articles/") ||
+        (legacyCover === new URL("/assets/cover.jpg", location.origin).href ? legacyCover : null);
       const title = text(item, "title");
       if (!link || !cover || !title || seen.has(link)) throw Error("Invalid catalog item");
       seen.add(link);
