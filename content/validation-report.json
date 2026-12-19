@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-18T20:59:22.609586+00:00",
-  "items": 89,
-  "images": 357,
-  "recent_items": 34,
-  "unique_guids": 89,
+  "checked_at": "2026-12-19T16:32:51.568089+00:00",
+  "items": 90,
+  "images": 361,
+  "recent_items": 33,
+  "unique_guids": 90,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/kofe-braziliya-naturalnaya-mytaya-obrabotka/",
+      "characters": 4435,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/iguasu-braziliya-avtobus-tropa-vodopady/",
       "characters": 4797,

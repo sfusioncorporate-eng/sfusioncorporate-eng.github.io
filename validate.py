@@ -30,7 +30,7 @@ def check():
             assert cta['url'] == 'https://www.youtube.com/@geonevazhno', 'CTA must point to the confirmed YouTube channel'
     rss = read_rss(ROOT)
     documents = [(ROOT/'rss.xml', rss)]
-    documents.extend((path, path.read_text()) for path in [ROOT/'index.html', *ROOT.glob('articles/*/index.html')])
+    documents.extend((path, path.read_text()) for path in [ROOT/'index.html', ROOT/'catalog/index.html', *ROOT.glob('articles/*/index.html')])
     for path, text in documents:
         assert not any(term in text.lower() for term in ['instagram', 'facebook', 'инстаграм', 'фейсбук']), f'Forbidden social promotion: {path}'
     slots = [a['slot_id'] for a in scheduled]
@@ -41,7 +41,7 @@ def check():
     assert 10 <= len(items) <= 500, f'Unexpected item count: {len(items)}'
     guids = [i.findtext('guid') for i in items]
     assert len(set(guids)) == len(items)
-    urls = {BASE+'/rss.xml',BASE+'/',BASE+'/assets/style.css',BASE+'/robots.txt',BASE+'/sitemap.xml'}
+    urls = {BASE+'/rss.xml',BASE+'/',BASE+'/assets/style.css',BASE+'/robots.txt',BASE+'/sitemap.xml',BASE+'/catalog/',BASE+'/catalog/catalog.js'}
     image_hashes = set()
     total_images = 0
     now = datetime.now(timezone.utc)
@@ -92,12 +92,27 @@ def check():
         summaries.append({'url':link,'characters':len(fragment.text_content()),'images':len(imgs)})
     assert recent >= 3
     homepage = html.fromstring((ROOT/'index.html').read_text())
-    assert len(homepage.xpath('//a[@class="story"]')) == len(items)
+    # The verified homepage is an immutable snapshot, not the live archive.
+    assert hashlib.sha256((ROOT/'index.html').read_bytes()).hexdigest() == "c7db9224d007b29503f2085d1acb14550f82e52aefdd138a5b4d2537e4d7c63d", 'Verified homepage changed'
+    historic_links = [BASE + a for a in homepage.xpath('//a[@class="story"]/@href')]
+    assert len(historic_links) == len(set(historic_links)) == 89
+    assert set(historic_links).issubset(set(guids)), 'Historic home links lost'
+    catalog = html.fromstring((ROOT/'catalog/index.html').read_text())
+    assert catalog.xpath('//script/@src') == ['/catalog/catalog.js']
+    assert catalog.xpath('//link[@rel="alternate"]/@href') == ['/rss.xml']
+    assert (ROOT/'catalog/catalog.js').is_file()
+    sitemap = ET.parse(ROOT/'sitemap.xml')
+    locations = {e.text for e in sitemap.getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
+    assert set(guids).issubset(locations) and BASE+'/catalog/' in locations
+
     token = homepage.xpath('//meta[@name="zen-verification"]/@content')[0]
     assert len(token) == 64
     verification_path = ROOT/f'zen_{token}.html'
     assert verification_path.exists() and token in verification_path.read_text()
-    urls.add(BASE+'/'+verification_path.name)
+    # Verify the public file in memory only; never include its URL or contents in published reports.
+    if '--live' in sys.argv:
+        with urlopen(Request(BASE+'/'+verification_path.name,headers={'User-Agent':'Mozilla/5.0 JournalValidation/1.0'}),timeout=45) as resp:
+            assert resp.status == 200 and resp.read() == verification_path.read_bytes(), 'Live domain verification file differs'
     assert 'Disallow: /' not in (ROOT/'robots.txt').read_text()
     ET.parse(ROOT/'sitemap.xml')
     live_results = []
