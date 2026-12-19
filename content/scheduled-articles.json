@@ -1,97 +1,93 @@
 [
   {
-    "slug": "kofe-braziliya-naturalnaya-mytaya-obrabotka",
-    "title": "Кофе из Бразилии: чем отличаются натуральная и мытая обработка",
-    "description": "Как читаются названия способов обработки, зачем сушат целый плод и как сравнить два бразильских кофе дома.",
-    "section": "Еда и покупки",
-    "slot_id": "2026-12-19-morning",
-    "blocks": [
-      {
-        "heading": "Сначала разберитесь, что сушат",
-        "image": "kofe-braziliya-naturalnaya-mytaya-obrabotka-1",
-        "alt": "Красные плоды кофе на ветке и раскрытый плод с семенами",
-        "paragraphs": [
-          "Представьте: в бразильской обжарочной рядом стоят два пакета кофе. Оба из Бразилии, оба средней обжарки. На одном — processo natural, на другом — lavado. По первому слову легко решить, что один кофе «натуральнее» другого. Но на пакете с описанием зерна оба обозначают то, что производитель сделал с плодом после сбора.",
-          "Зерно, которое попадает в кофемолку, — семя. Оно растёт внутри плода, окружённое кожицей, мякотью и другими оболочками. У зрелого плода, который в Бразилии называют cereja — буквально «вишня», часто красная кожица, хотя цвет зависит от сорта. Внутри обычно два семени. Представьте их в разрезе: тогда проще запомнить главный вопрос обработки — что останется вокруг семени, когда его отправят сушиться?",
-          "На этикетке это обычно поле processamento, то есть «обработка». Оно рассказывает о работе на ферме до обжарки, тогда как torra — уже степень обжарки. Оба пункта полезны, если хотите понять, почему два пакета из одного региона дают разные чашки."
-        ]
-      },
-      {
-        "heading": "Натуральный: плод сушат целиком",
-        "image": "kofe-braziliya-naturalnaya-mytaya-obrabotka-2",
-        "alt": "Целые плоды кофе на площадке для сушки",
-        "paragraphs": [
-          "При натуральной, или сухой, обработке на сушку отправляют целый плод. Кожицу и мякоть снимают позже. Это не значит, что к урожаю вообще не прикасалась вода. Например, институт сельскохозяйственных исследований штата Эспириту-Санту описывает, как перед сушкой целых плодов их промывают и отделяют лёгкие плоды и примеси. Важная деталь в слове «сухая» — в каком виде плод сохнет.",
-          "На этом этапе вместо привычных светлых или коричневых зёрен на площадке можно увидеть сморщенные тёмные плоды. Их сушат и на бетонных площадках, и на приподнятых настилах. Вид такой площадки поможет понять метод только в одном случае: если видно, что лежит на ней. Сама поверхность ничего не говорит о том, когда сняли кожицу.",
-          "Метод часто связывают с заметной сладостью и более плотной чашкой. В материале о робусте из бразильской Амазонии Embrapa описывает более выраженный и сладкий профиль как возможный результат сухой обработки. Это хороший ориентир для выбора, если такое описание вам нравится. У другого лота результат может отличаться: важны и сами плоды, и то, как их сушили и обжаривали."
-        ]
-      },
-      {
-        "heading": "Мытый и очищенный плод: в чём разница",
-        "image": "kofe-braziliya-naturalnaya-mytaya-obrabotka-3",
-        "alt": "Светлые семена кофе после удаления кожицы на сушильном настиле",
-        "paragraphs": [
-          "У мытого кофе, который на пакете могут обозначить как lavado, кожицу снимают до сушки. Затем удаляют слизистый слой вокруг семени. Эту работу делают разными способами: например, дают слою отделиться при ферментации, после чего зёрна промывают. До обжарки ещё далеко: сначала зерно должно высохнуть, а оставшиеся оболочки снимают при дальнейшей обработке.",
-          "Между целым высушенным плодом и мытым кофе есть ещё один вариант, знакомый бразильским производителям: cereja descascado — «плод со снятой кожицей». В такой схеме часть липкого слоя может остаться на зерне во время сушки. Поэтому слова «сняли кожицу» ещё не отвечают на вопрос, каким будет следующий этап. Если в магазине вам важно сравнить обработки, спросите, снимали ли этот слой перед сушкой.",
-          "«Мытый» не означает «без вкуса» и не обещает, что чашка окажется кислой. У влажных способов есть разные варианты, а послевкусие и плотность чашки зависят не только от них. Если на пакете мало информации и метод для вас важен, попросите описать конкретный лот."
-        ]
-      },
-      {
-        "heading": "На полке сравните ещё и обжарку",
-        "image": "kofe-braziliya-naturalnaya-mytaya-obrabotka-4",
-        "alt": "Два пакета кофе и чашка чёрного фильтр-кофе в обжарочной",
-        "paragraphs": [
-          "Если хочется почувствовать разницу именно в обработке, подберите два небольших пакета одного вида кофе с близкой обжаркой. Ещё лучше, если совпадут ферма или хотя бы регион и у обжарщика есть два сравнимых лота. Сравнение тёмной обжарки с одной фермы и светлой с другой тоже может быть интересным, только отделить вклад обработки в этот раз не получится.",
-          "Дома заварите одинаковое количество кофе и воды одним способом. Попробуйте обе чашки тёплыми и после небольшого остывания. Вместо попытки угадать все слова с упаковки сравните то, что проще заметить: где чашка ощущается плотнее, где ярче воспринимается кислинка и какое послевкусие хочется попробовать ещё раз.",
-          "Если покупаете один пакет, начните с описания вкуса, который любите, затем проверьте обжарку и обработку. Надпись «натуральная» подскажет, что сушили целый плод; «мытая» — что кожицу и липкий слой удалили до сушки. Это полезная подсказка о пути зерна к чашке, а выбрать любимый вкус проще после сравнения."
-        ]
-      }
+    "slug": "duny-maranyana-braziliya-sezonnye-laguny",
+    "title": "Почему лагуны среди дюн Мараньяна в Бразилии появляются и исчезают",
+    "description": "Как дожди наполняют лагуны между дюнами Мараньяна и что уточнить перед поездкой из Баррейриньяса или Санту-Амару.",
+    "section": "Путешествия",
+    "slot_id": "2026-12-19-evening",
+    "checked_at": "2026-12-19",
+    "editorial_score": 92,
+    "youtube_only_cta": true,
+    "sources": [
+      "https://whc.unesco.org/en/list/1611/",
+      "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/barreirinhas",
+      "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/santo-amaro",
+      "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante"
+    ],
+    "source_labels": [
+      "ЮНЕСКО: дюны, осадки и лагуны",
+      "ICMBio: маршруты из Баррейриньяса",
+      "ICMBio: маршруты из Санту-Амару",
+      "ICMBio: правила посещения парка"
     ],
     "cta": {
-      "text": "Больше о продуктах и повседневной жизни в Бразилии — на YouTube-канале «Гео Неважно».",
+      "text": "Больше о природе и повседневной жизни в Бразилии — на YouTube-канале «Гео Неважно».",
       "url": "https://www.youtube.com/@geonevazhno",
       "label": "Смотреть «Гео Неважно» на YouTube"
     },
-    "youtube_only_cta": true,
-    "sources": [
-      "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1142740/1/Doc-287-cafe-arabicacafeespecial-Incaper.pdf",
-      "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/971467/1/producaodecafecereja.pdf",
-      "https://www.embrapa.br/busca-de-noticias/-/noticia/62985017/artigo--robustas-amazonicos-finos-quem-semeia-boas-praticas-colhe-qualidade"
-    ],
-    "source_labels": [
-      "Incaper: обработка арабики в Эспириту-Санту",
-      "Embrapa: строение плода и способы обработки кофе",
-      "Embrapa: обработка и вкус амазонской робусты"
-    ],
-    "checked_at": "2026-12-19",
-    "editorial_score": 90,
-    "editorial_review": {
-      "scores": {
-        "title": 19,
-        "usefulness": 23,
-        "structure": 18,
-        "language": 14,
-        "facts": 9,
-        "cta": 7
+    "blocks": [
+      {
+        "heading": "Откуда вода в песчаных впадинах",
+        "alt": "Светлые дюны и пресные лагуны между ними",
+        "image": "duny-maranyana-braziliya-sezonnye-laguny-1",
+        "paragraphs": [
+          "На снимке с дюн Мараньяна легко принять полоску синей воды за залив: белый песок спускается прямо к кромке, а за первым гребнем блестит другая лагуна. Но среди дюн национального парка Ленсойс-Мараньенсис (Lençóis Maranhenses) на северо-востоке Бразилии есть пресные лагуны, которые заполняются за счёт дождей. Это объясняет, почему на двух фотографиях одного маршрута берег может выглядеть совсем по-разному.",
+          "Парк находится на восточном побережье штата Мараньян. Морские процессы участвуют в накоплении песка на побережье, а ветер переносит песок вглубь суши и собирает его в цепочки дюн. В сезон дождей поднимается уровень грунтовых вод. Между гребнями, где поверхность ниже, появляется вода. Океан здесь важен для истории песка, а воду для временных лагун приносят осадки.",
+          "Эту связь удобно представить по рельефу: песчаный гребень остаётся над водой, даже когда соседняя впадина заполнена почти целиком. С вершины видны отдельные полосы воды, там, где снизу вы могли бы увидеть только одну лагуну. Именно чередование гребней и впадин создаёт рисунок пейзажа."
+        ]
       },
-      "title_candidates": [
-        "Кофе из Бразилии: чем отличаются натуральная и мытая обработка",
-        "Как выбрать кофе из Бразилии: что значит «натуральный» и «мытый»",
-        "Бразильский кофе на полке: почему важно знать, как сушили зерно"
+      {
+        "heading": "Как понять, чего ждать от сезона",
+        "alt": "Мелководье у песчаного берега лагуны",
+        "image": "duny-maranyana-braziliya-sezonnye-laguny-2",
+        "paragraphs": [
+          "В засушливый сезон временные лагуны могут исчезать. При этом в парке есть и водоёмы, которые сохраняются круглый год. Поэтому фразы «в парке сейчас есть вода» и «на выбранном маршруте лагуны полные» описывают разные вещи. Даже две соседние впадины могут выглядеть неодинаково: в одной вода занимает дно, в другой она доходит почти до подножия дюны.",
+          "В Санту-Амару есть наглядный пример — маршрут к лагунам Эмендадас (Lagoa das Emendadas). По описанию администрации парка, название связано с двумя лагунами, которые соединяются при большом объёме воды. При низком уровне та же впадина может дать совсем другой вид: между водоёмами остаётся песчаный участок.",
+          "Если главная цель поездки — увидеть полные лагуны, календарь дождей поможет прикинуть подходящий период, а решение лучше принимать по свежим наблюдениям с выбранного маршрута. Попросите у организатора наблюдение за последние дни или недавний снимок именно с этого участка. Уточните и дату съёмки: фотография без даты показывает, как место может выглядеть, но мало говорит о ближайших выходных."
+        ]
+      },
+      {
+        "heading": "В какой город ехать за своим маршрутом",
+        "alt": "Пеший участок по светлому песку между дюнами",
+        "image": "duny-maranyana-braziliya-sezonnye-laguny-3",
+        "paragraphs": [
+          "Баррейриньяс (Barreirinhas) и Санту-Амару-ду-Мараньян (Santo Amaro do Maranhão) — два основных города, через которые посещают парк. Сначала лучше выбрать конкретный маршрут, а уже затем искать жильё и транспорт. Расстояние от гостиницы до парка на карте не скажет, сколько времени займёт дорога до начала пешего участка.",
+          "Из Баррейриньяса, например, отправляются к Голубой лагуне (Lagoa Azul) и к Красивой лагуне (Lagoa Bonita). Это разные маршруты. Во втором случае администрация описывает поездку по песчаным дорогам на машине с полным приводом и выход к деревянной лестнице, по которой поднимаются к полю дюн. Такой вариант стоит оценивать по тому, насколько удобен подъём всей вашей компании.",
+          "Из Санту-Амару есть варианты с другой логистикой. К лагунам Эмендадас придётся идти от стоянки и подниматься по песку. Маршрут «Америка» (Circuito América), напротив, начинается с лодки, которая идёт по реке Алегри и озеру Санту-Амару. Если кто-то тяжело переносит долгие прогулки по песку, спросите о пешей части после высадки: способ добраться до начала маршрута не описывает его целиком."
+        ]
+      },
+      {
+        "heading": "Что уточнить перед оплатой поездки",
+        "alt": "Небольшой рюкзак, фляга и панама на краю песчаной тропы",
+        "image": "duny-maranyana-braziliya-sezonnye-laguny-4",
+        "paragraphs": [
+          "Отправьте организатору три вопроса одним сообщением: какие лагуны сейчас с водой на вашем маршруте, сколько идти по песку от последней остановки транспорта и во сколько вы вернётесь к месту посадки. Ответы проще сравнить, если оба предложения относятся к одному городу и к одной дате. Спросите, включает ли цена дорогу от гостиницы, чтобы сравнить полную стоимость.",
+          "Администрация парка указывает, что сама не взимает плату за доступ. Местные операторы берут деньги за свои услуги, в том числе за транспорт и сопровождение. Для поездок по территории парка проверяйте аккредитацию оператора и следуйте указаниям проводника. Обычный автомобиль можно использовать, чтобы добраться до города, а режим проезда в парк нужно уточнять отдельно: транспорт без разрешения туда не допускается.",
+          "На открытых дюнах пригодится питьевая вода и защита от солнца. Для первого знакомства разумно оставить себе возможность поменять маршрут по свежей информации о лагунах. Тогда даже если вода у одной из них ушла, у вас останется выбор: найти участок с водой или поехать ради самих дюн, уже понимая, какой пейзаж вас ждёт."
+        ]
+      }
+    ],
+    "editorial_check": {
+      "score_breakdown": [
+        19,
+        23,
+        18,
+        14,
+        10,
+        8
       ],
-      "corrections": [
-        "Сухая обработка отделена от предварительной промывки.",
-        "Добавлен отдельный разбор обработки со снятием только кожицы.",
-        "Вкусовые характеристики описаны как тенденция, а не гарантия.",
-        "Совет о домашнем сравнении учитывает обжарку и происхождение."
-      ],
-      "image_origin": "Four individual photorealistic image_gen editorial illustrations; illustrative environments, no claims of exact places"
+      "revisions": [
+        "Уточнено, что поднимается уровень грунтовых вод и исчезают именно временные лагуны.",
+        "Вместо обещания полного водоёма в определённом месяце добавлена проверка конкретного маршрута.",
+        "Разделены поездка в город, проезд в парк и пеший участок."
+      ]
     },
     "image_prompts": [
-      "Use case photorealistic-natural. Horizontal full-frame 16:9. ONE IMAGE = ONE DESIGN. No collage, no grid, no contact sheet, no split screen, no panels, no words or watermarks. Editorial photograph at a generic Brazilian coffee farm. Close natural view of a small coffee branch with abundant ripe red coffee cherries and dark green leaves, one freshly split red cherry on the palm of a worker in the foreground revealing its two pale raw seeds side by side. Accurate coffee fruit anatomy, only one unobtrusive human hand, no exact farm depicted, tactile soft morning light.",
-      "Use case photorealistic-natural. Horizontal full-frame 16:9. ONE IMAGE = ONE DESIGN. No collage, no grid, no contact sheet, no split screen, no panels, no words or watermarks. Editorial photo of whole coffee cherries drying on a broad concrete patio at an ordinary coffee farm in Minas Gerais, Brazil. Foreground shallow layers of reddish brown wrinkled whole coffee fruits, a modest wide wooden rake resting on the patio, distant rolling planted hills, quiet warm daylight, nothing branded. Whole drying cherries, no roasted beans, no machinery.",
-      "Use case photorealistic-natural. Horizontal full-frame 16:9. ONE IMAGE = ONE DESIGN. No collage, no grid, no contact sheet, no split screen, no panels, no words or watermarks. Editorial detail photograph of pale freshly pulped unroasted coffee seeds still in their light parchment and glistening thin mucilage, spread thin on a simple raised mesh drying bed at a generic Brazilian coffee farm. A few empty reddish coffee fruit skins in a small metal tray at the edge for context. Authentic agricultural setting, no sugar or honey jar, soft diffuse daylight.",
-      "Use case photorealistic-natural. Horizontal full-frame 16:9. ONE IMAGE = ONE DESIGN. No collage, no grid, no contact sheet, no split screen, no panels, no words or watermarks. Editorial photorealistic still life in a small Brazilian coffee roastery: two unmarked plain kraft coffee bags upright on a wood table, a white plain cup of black filter coffee, scattered roasted beans on a small dish, and a notebook with no readable words. Calm morning daylight, natural commercial editorial photography, no branding and no designed labels."
-    ]
+      "Generate one wide 16:9 photorealistic editorial landscape photograph, photography only, single scene, no text, no collage, no panels. Independent conceptual illustration inspired by Lençóis Maranhenses, Maranhão, Brazil, not any named lagoon or exact viewpoint. Oblique aerial view of long overlapping crescent-shaped ivory sand dunes with shallow blue-green freshwater pools in the natural interdune troughs, varied water levels, realistic coastal haze and bright morning sunlight. No sea in frame, no trees or structures, photoreal sand. Frame naturally across a panoramic 16:9 canvas.",
+      "One standalone photorealistic horizontal 16:9 editorial photograph, no collage or panels. At ground level in an unidentifiable conceptual dunescape inspired by Maranhão Brazil: very shallow freshwater in a receding lagoon, pale moist sand edge with a precise delicate darker waterline, textured wind ripples, dry ivory dune rising in the background, soft afternoon sunlight. Natural desaturated colors, eye-level field photography, no text, no people, no location markers. This image should illustrate seasonal water level, no before-and-after.",
+      "One standalone 16:9 photoreal travel editorial photograph, no panels, no text, no logos. A pair of small adult walkers viewed from far behind on an unmarked sand slope and crest between pale Brazilian coastal dunes, generic interpretation of a hike in Maranhão, not a real named route or viewpoint. One wears a simple brimmed hat; ample empty space, believable walking posture, naturally spaced footprints, a single muted blue-green lagoon partly visible in the distance, bright natural daylight, realistic camera.",
+      "One standalone horizontal 16:9 photorealistic editorial travel photo, one design only, no collage, typography or logo. Practical hiking essentials deliberately set down by a traveler for a moment: small canvas backpack, reusable water bottle with cap, plain sun hat, lying next to each other in the foreground on sunlit fine pale sand at the edge of a trail, softly blurred ivory dunes in the distance, real fabric texture and lighting, no people or branded objects, no identifiable named place. Quiet documentary framing, naturally composed across the full 16:9 frame."
+    ],
+    "image_provenance": "Four separate ImageGen generations; 16:9 JPEG; illustrative scenes, no named viewpoint."
   }
 ]

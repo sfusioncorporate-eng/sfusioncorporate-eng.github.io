@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-19T16:32:51.568089+00:00",
-  "items": 90,
-  "images": 361,
-  "recent_items": 33,
-  "unique_guids": 90,
+  "checked_at": "2026-12-19T20:59:59.167668+00:00",
+  "items": 91,
+  "images": 365,
+  "recent_items": 34,
+  "unique_guids": 91,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/duny-maranyana-braziliya-sezonnye-laguny/",
+      "characters": 4704,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/kofe-braziliya-naturalnaya-mytaya-obrabotka/",
       "characters": 4435,
