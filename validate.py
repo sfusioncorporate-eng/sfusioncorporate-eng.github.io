@@ -41,7 +41,7 @@ def check():
     assert 10 <= len(items) <= 500, f'Unexpected item count: {len(items)}'
     guids = [i.findtext('guid') for i in items]
     assert len(set(guids)) == len(items)
-    urls = {BASE+'/rss.xml',BASE+'/',BASE+'/assets/style.css',BASE+'/robots.txt',BASE+'/sitemap.xml',BASE+'/catalog/',BASE+'/catalog/catalog.js'}
+    urls = {BASE+'/rss.xml',BASE+'/',BASE+'/assets/style.css',BASE+'/robots.txt',BASE+'/sitemap.xml',BASE+'/catalog/'}
     image_hashes = set()
     total_images = 0
     now = datetime.now(timezone.utc)
@@ -98,9 +98,13 @@ def check():
     assert len(historic_links) == len(set(historic_links)) == 89
     assert set(historic_links).issubset(set(guids)), 'Historic home links lost'
     catalog = html.fromstring((ROOT/'catalog/index.html').read_text())
-    assert catalog.xpath('//script/@src') == ['/catalog/catalog.js']
+    assert not catalog.xpath('//script'), 'Catalog must render without JavaScript'
     assert catalog.xpath('//link[@rel="alternate"]/@href') == ['/rss.xml']
-    assert (ROOT/'catalog/catalog.js').is_file()
+    catalog_cards = catalog.xpath('//a[@class="story"]')
+    assert len(catalog_cards) == len(items), 'Incomplete catalog'
+    assert [a.get('href') for a in catalog_cards] == guids, 'Catalog links must match RSS order'
+    assert [a.xpath('.//h3/text()')[0] for a in catalog_cards] == [i.findtext('title') for i in items]
+    assert [a.xpath('.//img/@src')[0] for a in catalog_cards] == [i.find('enclosure').get('url') for i in items]
     sitemap = ET.parse(ROOT/'sitemap.xml')
     locations = {e.text for e in sitemap.getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
     assert set(guids).issubset(locations) and BASE+'/catalog/' in locations

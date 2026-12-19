@@ -6,6 +6,8 @@ from html import escape
 from pathlib import Path
 import json
 import re
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from PIL import Image
 from factory_storage import SOURCE_NAMES, read_rss, scheduled_articles, write_rss
 
@@ -16,6 +18,27 @@ CONTENT = ROOT / 'content'
 
 def esc(value):
     return escape(str(value), quote=True)
+
+def write_catalog():
+    """Build a static catalog from public RSS metadata, without touching the verification homepage."""
+    feed = ET.fromstring(read_rss(ROOT))
+    cards = []
+    for item in feed.findall('./channel/item'):
+        title = item.findtext('title')
+        link = item.findtext('link')
+        cover = item.find('enclosure').get('url')
+        dt = parsedate_to_datetime(item.findtext('pubDate'))
+        cards.append(f'<a class="story" href="{esc(link)}"><div class="story-image"><img src="{esc(cover)}" alt="{esc(title)}" loading="lazy"></div><div class="story-text"><h3>{esc(title)}</h3><div class="story-bottom"><time datetime="{dt.isoformat()}">{dt.strftime("%d.%m.%Y")}</time><span>Читать статью ↗</span></div></div></a>')
+    catalog = ROOT/'catalog'
+    catalog.mkdir(exist_ok=True)
+    page = (f'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<title>Все статьи — Гео Неважно</title><meta name="description" content="Архив статей журнала Гео Неважно о жизни в Бразилии.">'
+            f'<link rel="canonical" href="{BASE}/catalog/"><link rel="alternate" type="application/rss+xml" title="Гео Неважно — полные статьи" href="/rss.xml">'
+            f'<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css"></head>'
+            f'<body><main><section class="latest" aria-labelledby="latest-title"><a class="back" href="/">← Главная</a>'
+            f'<div class="section-line"><h1 id="latest-title">Истории журнала</h1><a href="/rss.xml">RSS</a></div>'
+            f'<p>Материалов: {len(cards)}</p>' + '\n'.join(cards) + '</section></main></body></html>')
+    (catalog/'index.html').write_text(page,encoding='utf-8')
 
 def build():
     articles = [a for source in SOURCE_NAMES for a in json.loads((CONTENT/source).read_text())]
@@ -85,6 +108,7 @@ def build():
 <channel><title>Гео Неважно — журнал</title><link>{BASE}/</link><description>Истории о повседневной жизни во Флорианополисе, Бразилия.</description><language>ru</language><lastBuildDate>{format_datetime(max(datetime.fromisoformat(d) for d in dates.values()),usegmt=True)}</lastBuildDate><atom:link href="{BASE}/rss.xml" rel="self" type="application/rss+xml"/>
 '''
     write_rss(ROOT, rss_header + '\n'.join(items+[legacy_item]) + '\n</channel></rss>')
+    write_catalog()
     locations = [(BASE+'/',max(dates.values())), (BASE+'/catalog/',max(dates.values()))] + [(BASE+'/articles/'+a['slug']+'/',dates[a['slug']]) for a in articles] + [(BASE+'/articles/raion-u-okeana-arenda/','2026-10-04T15:55:34+00:00')]
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{url}</loc><lastmod>{date}</lastmod></url>' for url,date in locations)+'</urlset>')
     (CONTENT/'article-stats.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2)+'\n')
