@@ -1,69 +1,75 @@
 [
   {
-    "slug": "brazilia-zhilye-kvartaly-na-kolonnah",
-    "title": "Зачем в столице Бразилии подняли жилые дома на колонны и что оставили под ними",
-    "description": "Как устроены жилые кварталы столицы Бразилии, для чего оставляли открытый проход под корпусами и как читать адрес квартала.",
-    "section": "Города и архитектура",
-    "slot_id": "2026-12-21-morning",
+    "slug": "kakao-v-brazilii-plod-i-shokolad",
+    "title": "Какао в Бразилии: почему свежий плод совсем не похож на шоколад",
+    "description": "Что в плоде какао отправляется в сок, что — в шоколад и как отличить мякоть, «какао-мёд» и порошок на бразильских этикетках.",
+    "section": "Еда и покупки",
+    "slot_id": "2026-12-21-evening",
     "checked_at": "2026-12-21",
     "editorial_score": 92,
     "youtube_only_cta": true,
     "sources": [
-      "https://whc.unesco.org/en/list/445/",
-      "https://www.agenciabrasilia.df.gov.br/w/o-cruzamento-de-dois-eixos-e-uma-cidade-unica",
-      "https://portal.iphan.gov.br/uploads/ckfinder/arquivos/cartilha_unidade_vizinhanc%CC%A7a_iphan_df.pdf",
-      "https://www.economia.df.gov.br/documents/d/seec/pdf-7#page=44"
+      "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1046107/1/OSabordasFrutasTropicaisnoBrasiled012016.pdf#page=20",
+      "https://www.portalsdr.ba.gov.br/_portal/Sipaf/Produto/read/1937",
+      "https://www.portalsdr.ba.gov.br/_portal/Sipaf/Produto/read/2397",
+      "https://parauapebas.pa.gov.br/destaque/parauapebas-desponta-com-grande-potencial-em-producao-cacaueira/",
+      "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/chocolates-finos-e-de-aroma/mercados-de-cacau-fino#page=16",
+      "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2024/mapa-incentiva-a-producao-de-chocolates-finos-de-aroma/",
+      "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-regulamenta-definicoes-de-produtos-derivados-de-cacau-e-estabelece-percentual-minimo-de-cacau-em-chocolates"
     ],
     "source_labels": [
-      "ЮНЕСКО: градостроительный план Бразилиа",
-      "Agência Brasília: кварталы и жилые корпуса",
-      "Институт наследия Бразилии: устройство соседства",
-      "Федеральный округ: примеры обозначений кварталов"
+      "Embrapa — мякоть какао и её применение",
+      "Каталог штата Баия — мякоть какао из Ганду",
+      "Каталог штата Баия — «какао-мёд» из Итуберы",
+      "Администрация Парауапебаса — переработка какао в местном хозяйстве",
+      "Бразильская комиссия CEPLAC — ферментация и сушка бобов",
+      "Минсельхоз Бразилии — обработка какао и обжарка",
+      "Минсельхоз Бразилии — из чего получают масло, порошок и дроблёные бобы"
     ],
     "cta": {
-      "text": "Больше о бразильских городах и жизни в стране — на YouTube-канале «Гео Неважно».",
+      "text": "Больше о повседневной жизни и продуктах Бразилии — на YouTube-канале «Гео Неважно».",
       "url": "https://www.youtube.com/@geonevazhno",
       "label": "Смотреть «Гео Неважно» на YouTube"
     },
     "blocks": [
       {
-        "heading": "Квартал, который начинается с деревьев",
-        "alt": "Собирательный вид жилого квартала с домами среди деревьев",
-        "image": "brazilia-zhilye-kvartaly-na-kolonnah-1",
+        "heading": "Что скрывается под толстой кожурой",
+        "alt": "Раскрытый плод какао с семенами в белой мякоти",
+        "image": "kakao-v-brazilii-plod-i-shokolad-1",
         "paragraphs": [
-          "Представьте, что вы идёте к жилому дому в столице Бразилии. Ожидаете увидеть вдоль тротуара сплошной ряд фасадов, а вместо этого проходите между деревьями, выходите на газон и только потом замечаете несколько отдельно стоящих корпусов. Под одним из них видны колонны, между которыми можно пройти насквозь. Чтобы понять этот квартал, полезнее смотреть на пространство между домами, чем на их фасады.",
-          "Бразилиа строилась как новая столица с конца 1950-х годов и была торжественно открыта в 1960-м. В проекте Лусио Косты, известном как Plano Piloto — «Пилотный план», жилые районы распределили по двум частям вдоль транспортной оси. Их назвали Asa Norte и Asa Sul, то есть Северное и Южное крыло. В этих районах суперкуадра (superquadra) — крупный жилой квартал, который объединяет несколько домов и озеленённое пространство вокруг них.",
-          "Такой квартал удобно представить как группу корпусов внутри одной зелёной рамки. Дома не обязаны выстраиваться вдоль улицы одной стеной. Их можно развернуть по-разному, оставить между ними деревья и соединить дорожками. Это общее правило замысла, а не описание каждого двора в современной столице."
+          "Представьте, что в Баии перед вами разрезают ребристый плод какао. Внутри — плотные ряды семян, каждое в белой блестящей оболочке. Если от такого плода ждать вкуса тёмной плитки, первый сюрприз случится ещё до дегустации: у белой мякоти кисло-сладкий вкус. Из неё делают сок, а знакомый шоколадный аромат появится позже, когда обработают семена.",
+          "У плода три части, которые легко перепутать, если видеть какао только на обёртке. Снаружи — толстая кожура. Под ней — семена, которые производители называют какао-бобами. Их окружает мягкая сочная мякоть, по-португальски polpa de cacau. Именно она даёт свежему плоду сладость и кислинку и именно её можно встретить в бразильских продуктах отдельно от бобов.",
+          "У кооператива из Ганду в штате Баия такая мякоть есть в региональном каталоге семейных хозяйств отдельной позицией, в пакете на килограмм. В карточке продукта среди способов применения указаны соки, мороженое и десерты. Поэтому, увидев надпись polpa de cacau на пакете, ищите его среди фруктовых заготовок. По названию легко принять его за полуфабрикат для горячего шоколада, хотя это другой ингредиент."
         ]
       },
       {
-        "heading": "Что меняет открытый уровень под домом",
-        "alt": "Условный жилой корпус на колоннах с открытым проходом в тени",
-        "image": "brazilia-zhilye-kvartaly-na-kolonnah-2",
+        "heading": "Чем какао-сок отличается от «какао-мёда»",
+        "alt": "Стакан светлого сока из мякоти какао рядом с раскрытым плодом",
+        "image": "kakao-v-brazilii-plod-i-shokolad-2",
         "paragraphs": [
-          "На первый взгляд кажется, что под приподнятым корпусом забыли достроить этаж. Но pilotis — это опоры, которые несут здание и оставляют часть пространства на уровне земли открытой. В исходном замысле человек мог пройти под корпусом, а зелень и дорожки продолжались вдоль домов, не обрываясь у глухой стены первого этажа. ЮНЕСКО отдельно выделяет эту связь жилых зданий с ландшафтом.",
-          "Представьте путь от одного корпуса к другому. Если первый этаж закрыт стенами, корпус приходится обходить. Если под ним сохранён открытый проход, появляются другие варианты: срезать угол или перейти из солнечного двора на затенённый участок. Эффект лучше всего заметен на прогулке: дом виден издалека, а вблизи оказывается, что дорожка может продолжаться прямо под ним.",
-          "В проекте жилые корпуса обычно ограничивались шестью этажами над опорами. Это не повод считать этажи у каждого здания и искать ошибку. Например, правительственное издание Agência Brasília отмечает, что у корпуса D в квартале 308 Sul четыре этажа. Для прогулки важнее посмотреть, открыт ли конкретный проход и куда ведёт дорожка: проектный принцип сам по себе не описывает фактический доступ."
+          "Для сока берут белую мякоть, отделённую от семян. В меню такой напиток может называться suco de cacau. Если хочется уточнить, что подадут, достаточно спросить: «É suco da polpa?» — «Это сок из мякоти?» Этот вопрос точнее, чем просто переспросить про какао: одно и то же слово называет и плод, и знакомый порошок.",
+          "Ещё одна местная надпись — mel de cacau, буквально «какао-мёд». Так называют сладковатую жидкость, которую получают из мякоти после вскрытия плодов. Пчёлы для этого продукта не нужны. Он светлый и может быть кисло-сладким. Такой напиток есть, например, в карточке кооператива из Итуберы, штат Баия. В описании упоминаются мороженое и напитки, в которых эту жидкость смешивают с другими фруктами.",
+          "В муниципалитете Парауапебас, в штате Пара, один из производителей описал местной администрации, как получает оба продукта в одном хозяйстве. Для мякоти у него машина, отделяющая её от семян, для «мёда» — отдельный пресс. Это хороший пример того, почему два названия могут стоять рядом в ассортименте: оба продукта получают из сочной части плода, но продают как разные продукты."
         ]
       },
       {
-        "heading": "Зачем соседям четыре квартала",
-        "alt": "Иллюстрация пешеходной дорожки к небольшим магазинам у жилого квартала",
-        "image": "brazilia-zhilye-kvartaly-na-kolonnah-3",
+        "heading": "Когда у бобов появляется шоколадный аромат",
+        "alt": "Какао-бобы на деревянном сушильном настиле",
+        "image": "kakao-v-brazilii-plod-i-shokolad-3",
         "paragraphs": [
-          "Коста размышлял и о расстоянии от квартиры до школы или магазина. Несколько жилых кварталов должны были вместе образовывать unidade de vizinhança — «единицу соседства». Смысл в том, что нужные повседневные места располагаются рядом с домами, но распределяются по группе кварталов. Поэтому ряд магазинов у края жилой зоны не воспринимался как чужой объект: он входил в схему района.",
-          "Институт исторического и художественного наследия Бразилии приводит пример в Южном крыле. Группа 107, 108, 307 и 308 Sul была построена в первые годы столицы и показывает этот замысел. В неё входят жилые кварталы, местные магазины, школы и другие общественные места. Сам квартал 308 Sul стоит рассматривать в связи с соседями: если гулять только вокруг одного корпуса, устройство группы не видно.",
-          "На местности попробуйте проследить два разных пути, от дома до соседнего корпуса и от жилой дорожки к коммерческой улице. В первом случае хорошо видны тень, открытые уровни и газоны. Во втором — переход от жилой среды к месту, куда идут за покупками. У разных частей города результат будет отличаться: не каждую группу кварталов дополнили всеми объектами исходного плана."
+          "В одном из способов, описанных бразильской комиссией по какао, бобы ферментируют вместе с мякотью в деревянных ящиках с отверстиями. По мере ферментации часть мякоти разжижается и стекает. Пока масса меняется, в семенах формируются вещества, из которых при последующей обжарке складывается знакомый запах шоколада.",
+          "За ферментацией идёт сушка. В Бразилии бобы раскладывают на открытых настилах или сушат в оборудовании, если погода слишком влажная. Сушка снижает влажность перед хранением. Обжарку проводят позже, а её режим подбирают под партию. У плода, который только что раскрыли, эти этапы ещё впереди, поэтому от свежих бобов не стоит ждать того же вкуса, что от плитки.",
+          "После очистки бобов получают кусочки ядра. Их продают как дроблёные какао-бобы или измельчают в какао-массу. Из части этой массы прессованием извлекают какао-масло. Твёрдый остаток размалывают в порошок. Вот почему какао для выпечки и замороженная фруктовая заготовка могут происходить от одного дерева, но в рецепте ведут себя по-разному."
         ]
       },
       {
-        "heading": "Как не потерять нужный корпус",
-        "alt": "Условная схема навигации по жилому кварталу на экране телефона",
-        "image": "brazilia-zhilye-kvartaly-na-kolonnah-4",
+        "heading": "Что искать на бразильской упаковке",
+        "alt": "Какао-порошок, кусочки ядра какао и тёмный шоколад на столе",
+        "image": "kakao-v-brazilii-plod-i-shokolad-4",
         "paragraphs": [
-          "Если в адресе указано SQS 308, считайте это указанием на жилой квартал в Южном крыле: SQS соответствует Superquadra Sul. SQN означает Superquadra Norte — жилой квартал Северного крыла. В официальных списках можно встретить, например, SQS 308 и SQN 106. Сохраняйте буквы вместе с цифрами, даже если приложение уже распознало город.",
-          "Затем ищите bloco — корпус. Если точка поставлена только на квартал, она может оказаться у ближайшего подъезда для машин или посреди группы зданий. Попросите полное обозначение и, если предстоит встреча, уточните, с какой стороны удобнее подойти. Для прогулки достаточно выбрать квартал и одну следующую точку у его края, чтобы увидеть и внутренние дорожки, и связь с соседними местами.",
-          "У Бразилиа есть парадные оси и большие площади, но смысл жилого района проще увидеть на коротком маршруте от корпуса к магазину. Достаточно заметить, где дорожка выходит из тени под домом и как соединяет места, которыми люди пользуются каждый день."
+          "Если нужен фруктовый напиток, ищите polpa de cacau — мякоть какао. Для выпечки подойдёт cacau em pó — какао-порошок. Когда рядом стоит банка с надписью achocolatado, стоит прочитать состав: это продукт для шоколадного напитка, в котором могут быть сахар и другие добавки. Подмена одной банки другой меняет пропорции рецепта, даже если на обеих нарисовали один и тот же плод.",
+          "Надпись nibs de cacau означает дроблёные ядра бобов. Они пригодятся, если нужен хруст: например, в йогурте или граноле. В отличие от порошка, эти кусочки останутся заметными в готовом блюде. Если же на бутылке написано mel de cacau, состав подскажет, разлита ли жидкость сама по себе или смешана с другими фруктами.",
+          "Проще всего запомнить по тому, что лежит перед вами: белая мякоть вокруг семян идёт в сок, жидкость из неё продают как «какао-мёд», а из обработанных бобов делают шоколад и порошок. Если на бразильской этикетке крупно написано только cacau, следующее слово или список ингредиентов скажут о вкусе больше, чем картинка."
         ]
       }
     ],
@@ -77,21 +83,21 @@
         8
       ],
       "title_candidates": [
-        "Зачем в столице Бразилии подняли жилые дома на колонны и что оставили под ними",
-        "Почему жилые кварталы Бразилиа устроены как парк с домами на колоннах",
-        "Дома на колоннах в Бразилиа: как был устроен квартал для повседневной жизни"
+        "Какао в Бразилии: почему свежий плод совсем не похож на шоколад",
+        "Зачем в Бразилии из какао делают сок и что остаётся для шоколада",
+        "Сок, порошок и шоколад из одного плода: как используют какао в Бразилии"
       ],
       "revisions": [
-        "Разведены проект и фактический проход у конкретного здания.",
-        "Добавлен подтверждённый пример корпуса с четырьмя этажами.",
-        "Объяснены обозначения крыла и корпуса без вымышленного адреса квартиры."
+        "В зачине вкус мякоти сверён с описанием Embrapa.",
+        "Уточнено, что обработка в ящиках — один из способов ферментации.",
+        "Убраны неподтверждённые обобщения об ассортименте, добавлены карточки кооперативов из Ганду и Итуберы."
       ]
     },
     "image_prompts": [
-      "Only one 16:9 photoreal architectural editorial image, separately generated, no collage or text: aerial oblique overview of a fictional residential superquadra inspired by Plano Piloto in Brasília, Brazil. Several modest six-storey rectangular modernist apartment blocks among dense shade trees, lawn and walking paths and distinct vehicular access along the perimeter, Central Brazilian bright morning light, realistic urban scale. No actual identifiable place or landmark; unlabelled, no logos.",
-      "One standalone 16:9 photoreal architectural photograph at pedestrian height, fictional example of a Brazilian modernist residential block on slim concrete pilotis in Brasília, no named building. Deeply shaded open ground level flowing into grass and established tropical trees, above it orderly apartments with narrow balconies, two very small pedestrians crossing in the middle ground. Natural structural scale, morning light, no logos, no text, one scene no collage.",
-      "Single independent 16:9 photographic editorial landscape of a neighborhood in Brasília-inspired fictional Central Brazilian modernist city. Standing at a sunny walkway under lush trees, view toward simple low one- and two-storey neighborhood retail buildings with blank unbranded awnings, a single person walking with groceries, apartment slab partly visible in far background, everyday not luxurious. Do not depict real business or address, realistic style, no readable signs, no collage.",
-      "Generate one single photoreal 16:9 wide editorial close-up image showing a visitor holding a smartphone beside a garden path in a fictional Brasília-inspired residential superblock. Phone has a clean generic map screen with only pale rectangular building footprints, green squares and one dot, no route line, no legible words or numbers; unrecognizable modernist housing softly blurred through trees behind it, clearly illustrative and no exact map. Normal hands, soft sunlight, no logos, no photo collage or panels."
+      "One standalone landscape 16:9 photorealistic editorial food photograph, no panels or collage. An opened ripe ribbed yellow-orange cacao pod on a worn clean wooden worktop in a generic tropical Brazilian farm setting. Thick rind visible; inside are dozens of oval seeds closely packed and individually covered in glossy soft white mucilage, natural botany. A whole pod in the softly blurred background. No chocolate, no other fruit, no labels, no people, no text. Single framing, neutral natural light.",
+      "One standalone photorealistic editorial food photograph, landscape 16:9. In a simple shaded Brazilian farm kitchen, a plain transparent tumbler of pale ivory, slightly cloudy cacao fruit pulp juice, still and cool, on a modest wooden table. To one side an opened yellow ribbed cacao pod with white seed pulp in its cavity. Natural soft side light, believable food texture, single coherent scene, tumbler is the focus, no people, no label, no text, no collage or multiple panels.",
+      "Single standalone landscape 16:9 photorealistic documentary editorial photograph of fermented cacao beans drying spread in one shallow layer across a raised wooden drying bed in a modest tropical farm setting in Brazil. Medium close perspective from the edge of the bed, matte uneven tan and reddish-brown beans, each about almond size, timber rails and soft greenery beyond. Natural open-air daylight and authentic material detail. No people, no labels, no text, no montage, no collage, no different panels.",
+      "One landscape 16:9 photorealistic editorial culinary still life seen at table level from a slightly raised angle. In a coherent single composition on a light wooden table, a modest matte ceramic bowl of fine brown cocoa powder, a small cluster of rough irregular cacao nibs spilling from an unmarked metal teaspoon, and two small broken squares of dark chocolate. Natural window daylight and realistic colors, simple background. No fruit, people, lettering, packaging, graphical elements, collage or panels."
     ],
     "image_provenance": "Four independent ImageGen editorial illustrations of hypothetical scenes, not named buildings or locations."
   }

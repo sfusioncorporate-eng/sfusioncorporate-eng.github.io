@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-21T12:06:34.323091+00:00",
-  "items": 94,
-  "images": 377,
+  "checked_at": "2026-12-21T21:06:39.039225+00:00",
+  "items": 95,
+  "images": 381,
   "recent_items": 33,
-  "unique_guids": 94,
+  "unique_guids": 95,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/kakao-v-brazilii-plod-i-shokolad/",
+      "characters": 4883,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/brazilia-zhilye-kvartaly-na-kolonnah/",
       "characters": 4845,
