@@ -1,78 +1,78 @@
 [
   {
-    "slug": "kakao-v-brazilii-plod-i-shokolad",
-    "title": "Какао в Бразилии: почему свежий плод совсем не похож на шоколад",
-    "description": "Что в плоде какао отправляется в сок, что — в шоколад и как отличить мякоть, «какао-мёд» и порошок на бразильских этикетках.",
-    "section": "Еда и покупки",
-    "slot_id": "2026-12-21-evening",
-    "checked_at": "2026-12-21",
+    "slug": "paranapiakaba-braziliya-poezda-na-trose",
+    "title": "Как в Бразилии поезда поднимали на тросе и зачем у путей построили посёлок",
+    "description": "Как два поезда на одном тросе преодолевали подъём над Сантусом и где в Паранапиакабе сохранились следы железнодорожной работы.",
+    "section": "Города и путешествия",
+    "slot_id": "2026-12-22-morning",
+    "checked_at": "2026-12-22",
     "editorial_score": 92,
     "youtube_only_cta": true,
-    "sources": [
-      "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1046107/1/OSabordasFrutasTropicaisnoBrasiled012016.pdf#page=20",
-      "https://www.portalsdr.ba.gov.br/_portal/Sipaf/Produto/read/1937",
-      "https://www.portalsdr.ba.gov.br/_portal/Sipaf/Produto/read/2397",
-      "https://parauapebas.pa.gov.br/destaque/parauapebas-desponta-com-grande-potencial-em-producao-cacaueira/",
-      "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/chocolates-finos-e-de-aroma/mercados-de-cacau-fino#page=16",
-      "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2024/mapa-incentiva-a-producao-de-chocolates-finos-de-aroma/",
-      "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-regulamenta-definicoes-de-produtos-derivados-de-cacau-e-estabelece-percentual-minimo-de-cacau-em-chocolates"
-    ],
-    "source_labels": [
-      "Embrapa — мякоть какао и её применение",
-      "Каталог штата Баия — мякоть какао из Ганду",
-      "Каталог штата Баия — «какао-мёд» из Итуберы",
-      "Администрация Парауапебаса — переработка какао в местном хозяйстве",
-      "Бразильская комиссия CEPLAC — ферментация и сушка бобов",
-      "Минсельхоз Бразилии — обработка какао и обжарка",
-      "Минсельхоз Бразилии — из чего получают масло, порошок и дроблёные бобы"
-    ],
-    "cta": {
-      "text": "Больше о повседневной жизни и продуктах Бразилии — на YouTube-канале «Гео Неважно».",
-      "url": "https://www.youtube.com/@geonevazhno",
-      "label": "Смотреть «Гео Неважно» на YouTube"
-    },
     "blocks": [
       {
-        "heading": "Что скрывается под толстой кожурой",
-        "alt": "Раскрытый плод какао с семенами в белой мякоти",
-        "image": "kakao-v-brazilii-plod-i-shokolad-1",
+        "heading": "Что мешало поезду подняться от порта",
+        "image": "paranapiakaba-braziliya-poezda-na-trose-1",
+        "alt": "Условный пейзаж горной железной дороги среди атлантического леса",
         "paragraphs": [
-          "Представьте, что в Баии перед вами разрезают ребристый плод какао. Внутри — плотные ряды семян, каждое в белой блестящей оболочке. Если от такого плода ждать вкуса тёмной плитки, первый сюрприз случится ещё до дегустации: у белой мякоти кисло-сладкий вкус. Из неё делают сок, а знакомый шоколадный аромат появится позже, когда обработают семена.",
-          "У плода три части, которые легко перепутать, если видеть какао только на обёртке. Снаружи — толстая кожура. Под ней — семена, которые производители называют какао-бобами. Их окружает мягкая сочная мякоть, по-португальски polpa de cacau. Именно она даёт свежему плоду сладость и кислинку и именно её можно встретить в бразильских продуктах отдельно от бобов.",
-          "У кооператива из Ганду в штате Баия такая мякоть есть в региональном каталоге семейных хозяйств отдельной позицией, в пакете на килограмм. В карточке продукта среди способов применения указаны соки, мороженое и десерты. Поэтому, увидев надпись polpa de cacau на пакете, ищите его среди фруктовых заготовок. По названию легко принять его за полуфабрикат для горячего шоколада, хотя это другой ингредиент."
+          "Представьте поезд, который идёт от бразильского порта Сантус вглубь штата Сан-Паулу. У побережья ему предстоит подняться на плато через горы Серра-ду-Мар. На горной линии, открытой в 1901 году, навстречу ему мог спускаться другой состав. Его вес помогал тянуть первый вверх, пока стационарная машина перемещала стальной трос. У верхней точки подъёма вырос посёлок Паранапиакаба, где по расположению домов и мастерских до сих пор можно понять, чего требовала эта работа.",
+          "Железная дорога соединяла Сантус и Жундиаи через Сан-Паулу. Для грузов с плато она открывала путь к порту, а строителям приходилось искать способ преодолеть резкий перепад высот. По данным железнодорожного музея, горный участок у Паранапиакабы преодолевал около 800 метров по вертикали. Это перепад высот, а расстояние по рельсам было намного больше. Железную дорогу открыли в 1867 году, но ещё во время строительства наверху уже стояли рабочие бараки и появился небольшой путевой двор.",
+          "На современной карте посёлок относится к муниципалитету Санту-Андре. Чтобы представить его роль, полезно сначала найти Сантус у моря, затем Паранапиакабу у края плато. Станция в посёлке была связана с самым трудным отрезком линии, поэтому рядом понадобились люди, жильё и ремонтные мастерские."
         ]
       },
       {
-        "heading": "Чем какао-сок отличается от «какао-мёда»",
-        "alt": "Стакан светлого сока из мякоти какао рядом с раскрытым плодом",
-        "image": "kakao-v-brazilii-plod-i-shokolad-2",
+        "heading": "Как спускающийся состав помогал поднимать встречный",
+        "image": "paranapiakaba-braziliya-poezda-na-trose-2",
+        "alt": "Стальной трос на чугунном шкиве, иллюстрация принципа канатной тяги",
         "paragraphs": [
-          "Для сока берут белую мякоть, отделённую от семян. В меню такой напиток может называться suco de cacau. Если хочется уточнить, что подадут, достаточно спросить: «É suco da polpa?» — «Это сок из мякоти?» Этот вопрос точнее, чем просто переспросить про какао: одно и то же слово называет и плод, и знакомый порошок.",
-          "Ещё одна местная надпись — mel de cacau, буквально «какао-мёд». Так называют сладковатую жидкость, которую получают из мякоти после вскрытия плодов. Пчёлы для этого продукта не нужны. Он светлый и может быть кисло-сладким. Такой напиток есть, например, в карточке кооператива из Итуберы, штат Баия. В описании упоминаются мороженое и напитки, в которых эту жидкость смешивают с другими фруктами.",
-          "В муниципалитете Парауапебас, в штате Пара, один из производителей описал местной администрации, как получает оба продукта в одном хозяйстве. Для мякоти у него машина, отделяющая её от семян, для «мёда» — отдельный пресс. Это хороший пример того, почему два названия могут стоять рядом в ассортименте: оба продукта получают из сочной части плода, но продают как разные продукты."
+          "Горный подъём разделили на участки. У первой системы, действовавшей с открытия дороги, их было четыре. Когда движение выросло, построили вторую линию. Она открылась в 1901 году и имела пять ступеней. Поэтому при чтении музейных описаний можно встретить два разных числа: речь о двух поколениях дороги, которые в Бразилии называют Serra Velha и Serra Nova — «старый» и «новый» горные участки.",
+          "Во второй системе неподвижная машина приводила в движение стальной канат, который перемещался по шкивам. К канату присоединялись два состава. Один шёл вниз по склону, другой вверх. Спускающийся состав своим весом помогал поднимать встречный, а работой системы управляло оборудование на линии. Поезда двигались на рельсах: это фуникулёр с канатной тягой, хотя обычно этим словом называют небольшие пассажирские вагоны.",
+          "На каждой ступени второй линии стационарная машина работала на паре. Пятая находилась у Паранапиакабы, и именно там теперь размещается часть железнодорожного музея. Эта подробность объясняет, почему станционное хозяйство занимало столько места. Рядом с путями нужно было обслуживать не только составы, но и машины, которые оставались на месте."
         ]
       },
       {
-        "heading": "Когда у бобов появляется шоколадный аромат",
-        "alt": "Какао-бобы на деревянном сушильном настиле",
-        "image": "kakao-v-brazilii-plod-i-shokolad-3",
+        "heading": "Почему по обе стороны путей разные улицы",
+        "image": "paranapiakaba-braziliya-poezda-na-trose-3",
+        "alt": "Деревянные дома на регулярной улице, иллюстрация рабочего посёлка",
         "paragraphs": [
-          "В одном из способов, описанных бразильской комиссией по какао, бобы ферментируют вместе с мякотью в деревянных ящиках с отверстиями. По мере ферментации часть мякоти разжижается и стекает. Пока масса меняется, в семенах формируются вещества, из которых при последующей обжарке складывается знакомый запах шоколада.",
-          "За ферментацией идёт сушка. В Бразилии бобы раскладывают на открытых настилах или сушат в оборудовании, если погода слишком влажная. Сушка снижает влажность перед хранением. Обжарку проводят позже, а её режим подбирают под партию. У плода, который только что раскрыли, эти этапы ещё впереди, поэтому от свежих бобов не стоит ждать того же вкуса, что от плитки.",
-          "После очистки бобов получают кусочки ядра. Их продают как дроблёные какао-бобы или измельчают в какао-массу. Из части этой массы прессованием извлекают какао-масло. Твёрдый остаток размалывают в порошок. Вот почему какао для выпечки и замороженная фруктовая заготовка могут происходить от одного дерева, но в рецепте ведут себя по-разному."
+          "Посёлок рос сразу в нескольких местах. Верхняя часть, Parte Alta, сложилась на склоне вокруг церкви. В муниципальном описании у неё узкие улицы и дома, ориентированные к железнодорожному двору. Здесь жили в том числе люди, которые торговали продуктами и напрямую на железной дороге не работали.",
+          "У нижней части другая история. Когда компания расширяла линию, для её работников построили квартал Вила-Мартин-Смит. В нём были деревянные дома, регулярная сеть улиц и проходы для обслуживания. Жильё распределяли с учётом должности: в источниках описаны и сблокированные дома на несколько семей, и отдельные дома. Дом главного инженера — пример того, как служебная иерархия становилась заметной в планировке.",
+          "Пешеходная переправа над путями соединяет обе части. Если будете читать план посёлка, начните с железнодорожного двора и посмотрите на застройку по обе его стороны: на одном склоне — церковь и узкие улицы, внизу — более регулярный квартал. По этой разнице легче понять, где жильё строила компания, а где посёлок развивался вместе с местной торговлей."
         ]
       },
       {
-        "heading": "Что искать на бразильской упаковке",
-        "alt": "Какао-порошок, кусочки ядра какао и тёмный шоколад на столе",
-        "image": "kakao-v-brazilii-plod-i-shokolad-4",
+        "heading": "Что посмотреть, чтобы понять устройство дороги",
+        "image": "paranapiakaba-braziliya-poezda-na-trose-4",
+        "alt": "Железнодорожная колёсная пара в условной мастерской",
         "paragraphs": [
-          "Если нужен фруктовый напиток, ищите polpa de cacau — мякоть какао. Для выпечки подойдёт cacau em pó — какао-порошок. Когда рядом стоит банка с надписью achocolatado, стоит прочитать состав: это продукт для шоколадного напитка, в котором могут быть сахар и другие добавки. Подмена одной банки другой меняет пропорции рецепта, даже если на обеих нарисовали один и тот же плод.",
-          "Надпись nibs de cacau означает дроблёные ядра бобов. Они пригодятся, если нужен хруст: например, в йогурте или граноле. В отличие от порошка, эти кусочки останутся заметными в готовом блюде. Если же на бутылке написано mel de cacau, состав подскажет, разлита ли жидкость сама по себе или смешана с другими фруктами.",
-          "Проще всего запомнить по тому, что лежит перед вами: белая мякоть вокруг семян идёт в сок, жидкость из неё продают как «какао-мёд», а из обработанных бобов делают шоколад и порошок. Если на бразильской этикетке крупно написано только cacau, следующее слово или список ингредиентов скажут о вкусе больше, чем картинка."
+          "В железнодорожном дворе начните с двух ориентиров: станционных часов и входа в Музей фуникулёра. Часы помогали согласовывать движение поездов и рабочие смены. Музей занимает бывшие технические помещения, в числе которых мастерские и машинные здания. Там проще связать увиденные пути с тем, что оставалось за пределами пассажирского вагона: обслуживанием троса, паровым приводом и ремонтом.",
+          "Если планируете визит, проверьте часы музея и проход между частями посёлка на дату поездки. Оператор MRS объявил о реставрации исторической переправы и предусмотрел пешеходный доступ на время работ. Каким именно будет проход в день визита, лучше уточнить по свежим сообщениям и указателям. А если хотите приехать на туристическом поезде, ищите поездку до Паранапиакабы у оператора CPTM отдельно от обычного расписания пригородных поездов.",
+          "Для первой прогулки достаточно трёх точек на карте: железнодорожного двора, деревянных домов нижней части и церкви на склоне. Тогда станет понятно, почему здесь возник посёлок: рельсы помогали пройти через горы, а мастерские и жильё позволяли дороге работать изо дня в день."
         ]
       }
     ],
+    "sources": [
+      "https://www.gov.br/iphan/pt-br/superintendencias/sao-paulo/patrimonio-material",
+      "https://cadastro.museus.gov.br/museus/museu-tecnologico-ferroviario-de-paranapiacaba-museu-funicular/",
+      "https://www3.santoandre.sp.gov.br/fip/paranapiacaba-2/",
+      "https://www3.santoandre.sp.gov.br/turismosantoandre/mercado-6/",
+      "https://www3.santoandre.sp.gov.br/turismosantoandre/relogio-da-estacao/",
+      "https://www.mrs.com.br/noticia/mrs-investe-r-18-milhoes-na-restauracao-da-passarela-historica-de-paranapiacaba/",
+      "https://www.cptm.sp.gov.br/cptm/sua-viagem/expresso-turistico/trajetos/paranapiacaba"
+    ],
+    "source_labels": [
+      "Институт наследия Бразилии — железнодорожный посёлок",
+      "Реестр музеев Бразилии — устройство канатной тяги",
+      "Муниципалитет Санту-Андре — история посёлка и жилых кварталов",
+      "Туристический портал Санту-Андре — железнодорожный двор и часы",
+      "Туристический портал Санту-Андре — Музей фуникулёра",
+      "Железнодорожный оператор MRS — реставрация перехода",
+      "CPTM — туристический поезд в Паранапиакабу"
+    ],
+    "cta": {
+      "text": "Больше о местах и повседневной жизни Бразилии — на YouTube-канале «Гео Неважно».",
+      "url": "https://www.youtube.com/@geonevazhno",
+      "label": "Смотреть «Гео Неважно» на YouTube"
+    },
     "editorial_check": {
       "score_breakdown": [
         19,
@@ -83,22 +83,22 @@
         8
       ],
       "title_candidates": [
-        "Какао в Бразилии: почему свежий плод совсем не похож на шоколад",
-        "Зачем в Бразилии из какао делают сок и что остаётся для шоколада",
-        "Сок, порошок и шоколад из одного плода: как используют какао в Бразилии"
+        "Как в Бразилии поезда поднимали на тросе и зачем у путей построили посёлок",
+        "Зачем поездам из порта Сантус в Бразилии понадобился стальной трос",
+        "Поезда на тросе в Бразилии: как горная железная дорога изменила Паранапиакабу"
       ],
       "revisions": [
-        "В зачине вкус мякоти сверён с описанием Embrapa.",
-        "Уточнено, что обработка в ящиках — один из способов ферментации.",
-        "Убраны неподтверждённые обобщения об ассортименте, добавлены карточки кооперативов из Ганду и Итуберы."
+        "Сцена со встречными составами привязана ко второй линии 1901 года.",
+        "Проверено различие между перепадом высот и длиной участка, разделены две исторические системы.",
+        "Уточнён статус ремонта переправы по сообщению оператора. Часы, цены и доступность на конкретную дату не обещаны."
       ]
     },
     "image_prompts": [
-      "One standalone landscape 16:9 photorealistic editorial food photograph, no panels or collage. An opened ripe ribbed yellow-orange cacao pod on a worn clean wooden worktop in a generic tropical Brazilian farm setting. Thick rind visible; inside are dozens of oval seeds closely packed and individually covered in glossy soft white mucilage, natural botany. A whole pod in the softly blurred background. No chocolate, no other fruit, no labels, no people, no text. Single framing, neutral natural light.",
-      "One standalone photorealistic editorial food photograph, landscape 16:9. In a simple shaded Brazilian farm kitchen, a plain transparent tumbler of pale ivory, slightly cloudy cacao fruit pulp juice, still and cool, on a modest wooden table. To one side an opened yellow ribbed cacao pod with white seed pulp in its cavity. Natural soft side light, believable food texture, single coherent scene, tumbler is the focus, no people, no label, no text, no collage or multiple panels.",
-      "Single standalone landscape 16:9 photorealistic documentary editorial photograph of fermented cacao beans drying spread in one shallow layer across a raised wooden drying bed in a modest tropical farm setting in Brazil. Medium close perspective from the edge of the bed, matte uneven tan and reddish-brown beans, each about almond size, timber rails and soft greenery beyond. Natural open-air daylight and authentic material detail. No people, no labels, no text, no montage, no collage, no different panels.",
-      "One landscape 16:9 photorealistic editorial culinary still life seen at table level from a slightly raised angle. In a coherent single composition on a light wooden table, a modest matte ceramic bowl of fine brown cocoa powder, a small cluster of rough irregular cacao nibs spilling from an unmarked metal teaspoon, and two small broken squares of dark chocolate. Natural window daylight and realistic colors, simple background. No fruit, people, lettering, packaging, graphical elements, collage or panels."
+      "One full-frame standalone photorealistic 16:9 editorial photograph, fictional railway landscape inspired by Brazil's Serra do Mar, two steel rails in foreground curving into a green Atlantic Forest hillside with soft low clouds, moist crushed-stone ballast, lush tropical broadleaf plants, from an elevated safe distant vantage, documentary tonal restraint. No trains, no buildings, no named location, no people, no words, no collage, no panels.",
+      "One full-frame standalone photorealistic 16:9 close editorial photograph of a thick historic stranded steel haulage cable in a large grooved cast-iron pulley inside a fictional preserved 19th-century railway machine room, soft side light, weathered metal, industrial and mechanical plausibility, focus on cable resting in the pulley groove, no electricity, no sparks, no people, no signs or lettering, no montage or collage. An illustrative detail, not a named museum or an identifiable real artifact.",
+      "One full-frame standalone photorealistic 16:9 street-level editorial photograph of three simple neighboring timber cottages with gable roofs and small setbacks on an orderly lane, inspired by historic railway worker housing in southeastern Brazil. Small tropical gardens and soft cloudy daylight, realistic proportions, quiet atmosphere, one coherent continuous street scene. Fictional architecture, no recognizable location, people, cars, words, layout panels or collage.",
+      "One full-frame standalone photorealistic 16:9 editorial photograph of a fictional preserved railway workshop, viewed from its open doorway. In the foreground a single old dark steel railway wheelset with two flanged wheels secured to one axle on low stands, against a muted timber workshop interior in soft indirect daylight. Emphasis on maintenance and material detail, realistic equipment, no labels, no people, no collage, no panels. Do not depict a named museum."
     ],
-    "image_provenance": "Four independent ImageGen editorial illustrations of hypothetical scenes, not named buildings or locations."
+    "image_provenance": "Four independent ImageGen illustrations of fictional railway scenes and objects."
   }
 ]
