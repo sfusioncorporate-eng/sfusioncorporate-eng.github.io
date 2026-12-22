@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-22T11:58:10.702428+00:00",
-  "items": 96,
-  "images": 385,
+  "checked_at": "2026-12-22T21:00:53.855723+00:00",
+  "items": 97,
+  "images": 389,
   "recent_items": 34,
-  "unique_guids": 96,
+  "unique_guids": 97,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/viktoriya-braziliya-listya-i-tsvetki/",
+      "characters": 5086,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/paranapiakaba-braziliya-poezda-na-trose/",
       "characters": 5253,
