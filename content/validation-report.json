@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-24T21:01:45.707223+00:00",
-  "items": 101,
-  "images": 405,
+  "checked_at": "2026-12-25T12:03:37.564660+00:00",
+  "items": 102,
+  "images": 409,
   "recent_items": 35,
-  "unique_guids": 101,
+  "unique_guids": 102,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/azhurnye-steny-braziliya-svet-vozduh/",
+      "characters": 5486,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/rabanada-braziliya-rozhdestvenskiy-desert/",
       "characters": 5241,
