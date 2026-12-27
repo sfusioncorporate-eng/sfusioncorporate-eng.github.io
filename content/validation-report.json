@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-27T12:07:38.388689+00:00",
-  "items": 106,
-  "images": 425,
-  "recent_items": 39,
-  "unique_guids": 106,
+  "checked_at": "2026-12-27T21:00:38.556041+00:00",
+  "items": 107,
+  "images": 429,
+  "recent_items": 40,
+  "unique_guids": 107,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/karnaubskiy-vosk-palma-braziliya/",
+      "characters": 6077,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/belyy-puh-seyba-braziliya-semena/",
       "characters": 6025,
