@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-27T21:00:38.556041+00:00",
-  "items": 107,
-  "images": 429,
+  "checked_at": "2026-12-28T12:00:33.946607+00:00",
+  "items": 108,
+  "images": 433,
   "recent_items": 40,
-  "unique_guids": 107,
+  "unique_guids": 108,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/guarana-braziliya-plod-poroshok-napitok/",
+      "characters": 6097,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/karnaubskiy-vosk-palma-braziliya/",
       "characters": 6077,
