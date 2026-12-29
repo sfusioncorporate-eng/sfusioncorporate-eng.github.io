@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-29T12:06:56.732395+00:00",
-  "items": 110,
-  "images": 441,
-  "recent_items": 40,
-  "unique_guids": 110,
+  "checked_at": "2026-12-29T21:02:34.183108+00:00",
+  "items": 111,
+  "images": 445,
+  "recent_items": 39,
+  "unique_guids": 111,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/drozd-ryzhee-bryushko-braziliya/",
+      "characters": 6058,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/chayot-braziliya-vybor-prigotovlenie/",
       "characters": 5985,
