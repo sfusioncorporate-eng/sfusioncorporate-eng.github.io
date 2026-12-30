@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-29T21:02:34.183108+00:00",
-  "items": 111,
-  "images": 445,
+  "checked_at": "2026-12-30T12:08:59.915922+00:00",
+  "items": 112,
+  "images": 449,
   "recent_items": 39,
-  "unique_guids": 111,
+  "unique_guids": 112,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/shariki-v-deserte-brazilii-maniok/",
+      "characters": 6097,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/drozd-ryzhee-bryushko-braziliya/",
       "characters": 6058,
