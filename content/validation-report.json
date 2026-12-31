@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-31T12:02:57.974651+00:00",
-  "items": 114,
-  "images": 457,
+  "checked_at": "2026-12-31T20:59:33.530626+00:00",
+  "items": 115,
+  "images": 461,
   "recent_items": 40,
-  "unique_guids": 114,
+  "unique_guids": 115,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/arki-lapa-rio-akveduk-tramvai/",
+      "characters": 6049,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/brazilskii-oreh-plod-amazoniya/",
       "characters": 6104,
