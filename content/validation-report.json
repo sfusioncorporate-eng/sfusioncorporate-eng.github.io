@@ -1,11 +1,16 @@
 {
-  "checked_at": "2026-12-30T21:08:25.105269+00:00",
-  "items": 113,
-  "images": 453,
-  "recent_items": 39,
-  "unique_guids": 113,
+  "checked_at": "2026-12-31T12:02:57.974651+00:00",
+  "items": 114,
+  "images": 457,
+  "recent_items": 40,
+  "unique_guids": 114,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/brazilskii-oreh-plod-amazoniya/",
+      "characters": 6104,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/muraved-dlinnaya-morda-braziliya/",
       "characters": 5947,
