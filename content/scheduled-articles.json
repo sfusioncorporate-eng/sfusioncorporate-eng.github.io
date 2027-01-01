@@ -1,71 +1,73 @@
 [
   {
-    "slug": "derevo-imya-brazilii-pau-brasil",
-    "title": "Дерево, давшее имя Бразилии: как узнать его по цветам, листьям и шипам",
-    "description": "Где скрывается красный цвет древесины и какие внешние признаки помогают рассмотреть пау-бразил в ботаническом саду.",
-    "section": "Природа Бразилии",
-    "slot_id": "2027-01-01-morning",
+    "slug": "shokoladnye-shariki-braziliya-brigadeiro",
+    "title": "Шоколадные шарики в Бразилии: что внутри и зачем массу сначала готовят в кастрюле",
+    "description": "Как устроен бригадейро, почему рецепты со сгущённым и обычным молоком различаются и что значит вариант для ложки.",
+    "section": "Быт и кухня",
+    "slot_id": "2027-01-01-evening",
     "checked_at": "2027-01-01",
     "editorial_score": 90,
     "youtube_only_cta": true,
     "blocks": [
       {
-        "heading": "Красный цвет связан с древесиной внутри ствола",
+        "heading": "Под посыпкой находится приготовленная сладкая масса",
         "paragraphs": [
-          "Представьте прогулку по ботаническому саду в Бразилии: на табличке написано название страны, а перед вами обычная на первый взгляд зелёная крона. Ни красных листьев, ни алого ствола. Так может начаться знакомство с пау-бразил — деревом, чья древесина стала важным товаром ранней колониальной истории. Чтобы узнать его вживую, полезнее смотреть на цветки, листья и ветви.",
-          "Португальское pau-brasil — местное название дерева. В ботанических материалах Национального музея Федерального университета Рио-де-Жанейро его интенсивную эксплуатацию связывают с закреплением названия Brasil за страной. Это историческая связь между деревом, торговлей и названием территории. Подробная история самого слова шире одной короткой подписи на школьной картинке.",
-          "Университет Сан-Паулу объясняет происхождение красителя красной древесиной внутри ствола. Из-за этого исторический образ растения легко перепутать с внешним обликом живого дерева. Красный краситель не означает, что кора должна выглядеть как свежая краска. Описание древесины и признаки, которые вы видите с дорожки, отвечают на разные вопросы.",
-          "Не стоит царапать кору, чтобы проверить цвет. Для знакомства с материалом подходят подготовленный музейный образец или объяснение экскурсовода. А у живого растения можно решить более интересную задачу: собрать набор внешних признаков и сопоставить его с ботанической подписью, не повреждая дерево."
+          "Представьте бразильский стол со сладостями: маленькие тёмные шарики лежат в бумажных формочках, а сверху покрыты шоколадной посыпкой. По виду их легко принять за конфеты с твёрдой оболочкой. Но знакомство с бригадейро полезнее начать с кастрюли: сначала готовят густую массу, затем охлаждают и придают ей форму.",
+          "Brigadeiro — местное название этого десерта. На бразильском портале Receitas Nestlé один из базовых рецептов состоит из сгущённого молока, шоколадного порошка и сливочного масла. Посыпка появляется на завершающем этапе. Она отвечает за наружный слой и вид подачи, а основу сладости готовят отдельно.",
+          "Институт бразильской гастрономии Brasil a Gosto описывает бригадейро как сладость праздничного стола и отмечает разные формы подачи: шарики, небольшие стаканчики и вариант для ложки. Поэтому одинаковое название не обещает одинаковую плотность. Перед выбором рецепта стоит решить, какой именно результат вам нужен.",
+          "Для первой домашней попытки достаточно одного понятного формата. Например, если хочется поставить шарики в бумажных формочках, ищите рецепт, рассчитанный на формование. Если нужен десерт в стаканчике, начните с версии для ложки. Это решение лучше принять до покупки ингредиентов: тогда состав и способ приготовления будут вести к одной цели."
         ],
-        "image": "derevo-imya-brazilii-pau-brasil-1",
-        "alt": "Иллюстративный вид живого дерева пау-бразил с зелёной кроной в саду"
+        "image": "shokoladnye-shariki-braziliya-brigadeiro-1",
+        "alt": "Бригадейро в шоколадной посыпке в отдельных бумажных формочках"
       },
       {
-        "heading": "Один лист состоит из нескольких уровней маленьких листочков",
+        "heading": "У разных рецептов различается даже молочная основа",
         "paragraphs": [
-          "В описании Университета Сан-Паулу листья названы дваждыперистыми. Термин становится понятнее, если проследить ветвление глазами: от главной оси отходят боковые, а уже на них расположены маленькие листочки. То, что на фотографии кажется целой тонкой веточкой с зеленью, может оказаться одним сложным листом.",
-          "Начните наблюдение с места, где лист прикреплён к побегу. Затем найдите главную ось и одну боковую. Так легче увидеть устройство целиком и не принять каждый маленький зелёный элемент за отдельный простой лист. В карточке музея и ботанического сада Федерального университета Минас-Жерайс также отмечены сложные листья и блестящие листочки.",
-          "Ещё один заметный признак — шиповидные выросты на ветвях. В научном описании употребляется слово acúleos: по-русски такие образования называют шипами. Снимите их сбоку, если они видны с дорожки, но не проверяйте остроту пальцами. На фотографии важно сохранить связь выроста с ветвью, а не только крупный фрагмент коры.",
-          "Сам по себе мелкий перистый лист не даёт надёжного определения вида. Разные деревья могут казаться похожими, особенно в общем плане. Поэтому удобнее сделать два кадра: крона с частью ствола и лист целиком у места прикрепления. Потом добавьте снимок подписи и сопоставьте эти сведения, вместо того чтобы угадывать по одному листочку."
+          "Слово leite condensado на бразильской упаковке означает сгущённое молоко. Именно оно входит в упомянутую базовую версию Nestlé вместе с шоколадным порошком и маслом. Сохраните список из выбранного рецепта целиком, включая название порошка. Одна коричневая сухая смесь не обязательно повторяет состав другой.",
+          "Есть и содержательный бразильский контрпример. В рецепте Brasil a Gosto используются обычное молоко, сахар, масло, растворимый шоколадный порошок и желтки. Сгущённого молока в списке нет. Смешивать пропорции из этой версии с инструкцией для сгущёнки не стоит: исходные составы у них разные.",
+          "На том же портале Nestlé опубликована ещё одна версия с названием «традиционная», куда вместе с порошком входит полугорький шоколад. Это хороший повод читать состав, даже когда заголовок кажется знакомым. Слово «традиционный» не задаёт единую для всех авторов формулу и не отменяет проверку ингредиентов.",
+          "Практичный порядок такой: откройте один источник, выпишите состав и прочитайте приготовление до конца. Затем проверьте, что именно есть дома. Если хотите заменить ингредиент, найдите версию, где такая замена уже предусмотрена. Собирать начало из одного рецепта, середину из другого и ожидать точно такой же результат неудобно даже при небольшом наборе продуктов."
         ],
-        "image": "derevo-imya-brazilii-pau-brasil-2",
-        "alt": "Иллюстративный дваждыперистый лист пау-бразил с главной осью и боковыми осями"
+        "image": "shokoladnye-shariki-braziliya-brigadeiro-2",
+        "alt": "Сгущённое молоко, шоколадный порошок и сливочное масло для сладкой массы"
       },
       {
-        "heading": "В цветке сочетаются жёлтые и красноватый лепестки",
+        "heading": "Нагревание доводит массу до нужной густоты",
         "paragraphs": [
-          "Самая выразительная подсказка появляется при цветении. Ботанические описания USP и UFMG указывают четыре жёлтых лепестка и один отличающийся, красноватый. Такая деталь хорошо объясняет, почему дерево с красной древесиной в рассказах о прошлом на фотографиях живого цветения выглядит преимущественно жёлтым.",
-          "Ищите отдельный раскрытый цветок, а не только яркое пятно всей группы. Посмотрите, как соотносятся лепестки и где расположен более тёмный участок. Это упражнение полезнее попытки запомнить один оттенок: освещение камеры может сделать жёлтый теплее, а красноватый — темнее. Форма и взаимное расположение частей сохраняют больше информации.",
-          "У UFMG есть и описание плодов: они сухие, покрыты шипами, при созревании раскрываются и выпускают семена. Если цветков нет, дерево не становится неузнаваемым, просто набор доступных признаков меняется. На прогулке можно вернуться к листьям, побегам и подписи, а фотографию цветка оставить для сравнения с проверенным ботаническим источником.",
-          "Не рассчитывайте, что цветение обязательно совпадёт с вашим визитом. Снимок в справочнике показывает определённое состояние растения, а не обещание на выбранный день. Не нужно срывать соцветие для удобного ракурса: используйте увеличение камеры и сохраняйте в кадре часть ветви, чтобы потом было понятно, что именно вы рассматривали."
+          "В базовом рецепте Nestlé смесь нагревают на слабом огне и постоянно перемешивают до состояния, когда она начинает отходить от дна кастрюли. Так жидкая исходная смесь превращается в массу, которую после охлаждения можно формовать. Внешний вид шарика появляется в самом конце, а нужную для него консистенцию получают раньше.",
+          "В рецепте института Brasil a Gosto тоже сначала работают с массой в кастрюле, затем дают ей остыть и только после этого делают шарики. Общая последовательность помогает понять устройство десерта. Но она не даёт основания назначать всем версиям одинаковое количество минут: состав и конкретные указания нужно сохранять вместе.",
+          "Отдельно обратите внимание на охлаждение. В версии Nestlé с полугорьким шоколадом предусмотрено шесть часов в холодильнике перед формованием. Это условие конкретной рецептуры, а не обязательный срок для каждого бригадейро. Если сладости нужны к определённому часу, оцените весь процесс заранее, включая ожидание после плиты.",
+          "Не пытайтесь судить о результате только по таймеру. Сопоставляйте состояние смеси с описанием своего рецепта и не торопитесь брать горячую массу руками. Удобно заранее поставить рядом ёмкость для следующего этапа и подготовить место для охлаждения. Так финальное оформление не превращается в попытку одновременно искать посуду и справляться с кастрюлей."
         ],
-        "image": "derevo-imya-brazilii-pau-brasil-3",
-        "alt": "Иллюстративный крупный план цветка пау-бразил с жёлтыми и красноватым лепестками"
+        "image": "shokoladnye-shariki-braziliya-brigadeiro-3",
+        "alt": "Густая шоколадная масса в кастрюле с деревянной лопаткой"
       },
       {
-        "heading": "Дерево в саду и его природная среда — разные вещи",
+        "heading": "Десерт для ложки выбирают как отдельный формат",
         "paragraphs": [
-          "Оба университетских описания относят вид к Атлантическому лесу Бразилии. Поэтому автоматически помещать его в Амазонию только из-за известности страны было бы ошибкой. Место естественного происхождения и точка, где дерево посадили для обучения или озеленения, могут не совпадать. Сам факт встречи в городском саду не объясняет природный ареал.",
-          "Есть два конкретных примера, с которых удобно начать проверку названия: карточка лаборатории систематики растений USP для университетского ботанического сада и страница «Деревья музея» UFMG. В обеих используется научное имя Paubrasilia echinata. В более ранних описаниях, включая материалы UFRJ, встречается Caesalpinia echinata. Сохраните оба варианта для поиска сведений.",
-          "Музей UFMG связывает сокращение природных популяций с давней интенсивной торговлей древесиной и отмечает выращивание дерева в садах и на площадях. Эти два наблюдения важно держать рядом: наличие ухоженного экземпляра у дорожки не показывает состояние вида в лесу. Для посетителя достаточно бережного наблюдения, без сбора ветвей и семян.",
-          "Источники проверены 1 января 2027 года. На прогулке начните с подписи, затем рассмотрите устройство листа, выросты на ветвях и, если они есть, цветки. Красная древесина объясняет часть истории, а живое дерево раскрывается через детали. Такой порядок помогает увидеть за знакомым названием страны конкретное растение и сохранить его нетронутым."
+          "На португальском de colher означает «для ложки». В рецепте Brigadeiro de Colher на портале Nestlé используются сгущённое молоко, масло или маргарин и шоколадный напиток в порошке. Смесь доводят до густой кремовой текстуры и раскладывают в небольшие ёмкости. Этапа скатывания шариков в этом способе нет.",
+          "При выборе готовой сладости это даёт простой ориентир: посмотрите не только на вкус, но и на подачу. Шарик в бумажной формочке и крем в стаканчике предполагают разные способы есть десерт. В меню или разговоре полезнее уточнить формат, чем пытаться определить консистенцию по красивой фотографии шоколадной поверхности.",
+          "Для оформления шариков в базовой версии используется шоколадная посыпка. Её добавляют после приготовления и охлаждения массы, а не считают заменой шоколадному компоненту внутри. Если хотите попробовать разные покрытия, сначала добейтесь понятного результата по одному рецепту, затем меняйте оформление. Так будет легче понять, что изменилось во вкусе и текстуре.",
+          "Источники проверены 1 января 2027 года. Для знакомства с бригадейро запомните три решения: шарики или ложка, конкретный состав и полный порядок от кастрюли до охлаждения. Тогда небольшая бразильская сладость становится понятной задачей на кухне. А название на витрине помогает выбрать желаемую подачу, не обещая одинаковой рецептуры у всех авторов."
         ],
-        "image": "derevo-imya-brazilii-pau-brasil-4",
-        "alt": "Иллюстративный крупный план шиповидных выростов на ветви пау-бразил"
+        "image": "shokoladnye-shariki-braziliya-brigadeiro-4",
+        "alt": "Мягкий бригадейро в небольшом стаканчике для подачи с ложкой"
       }
     ],
     "sources": [
-      "https://sites.usp.br/jardimdabotanicausprp/pau-brasil-paubrasilia-echinata/",
-      "https://www.ufmg.br/mhnjb/pau-brasil/",
-      "https://museunacional.ufrj.br/hortobotanico/arvoresearbustos/Caesalpiniaechinata.html"
+      "https://www.receitasnestle.com.br/receitas/brigadeiro",
+      "https://brasilagosto.org/brigadeiro/",
+      "https://www.receitasnestle.com.br/receitas/receita-brigadeiro-tradicional",
+      "https://www.receitasnestle.com.br/receitas/brigadeiro-colher"
     ],
     "source_labels": [
-      "USP: научное имя, листья, цветки и красная древесина",
-      "UFMG: морфология, природная среда и история использования",
-      "Национальный музей UFRJ: связь торговли древесиной с названием Бразилии"
+      "Receitas Nestlé: базовая версия, густота и оформление шариков",
+      "Brasil a Gosto: рецепт с молоком и желтками, способы подачи",
+      "Receitas Nestlé: версия с полугорьким шоколадом и охлаждение",
+      "Receitas Nestlé: бригадейро для ложки"
     ],
     "cta": {
-      "text": "Больше историй о природе и повседневной жизни в Бразилии — на YouTube-канале «Гео Неважно».",
+      "text": "Больше историй о повседневной жизни и кухне Бразилии — на YouTube-канале «Гео Неважно».",
       "url": "https://www.youtube.com/@geonevazhno",
       "label": "Смотреть канал"
     },
@@ -79,24 +81,24 @@
         "cta": 8
       },
       "title_candidates": [
-        "Дерево, давшее имя Бразилии: как узнать его по цветам, листьям и шипам",
-        "Как выглядит пау-бразил: что искать на дереве из истории Бразилии",
-        "Красная древесина и жёлтые цветы: как рассмотреть известное дерево Бразилии"
+        "Шоколадные шарики в Бразилии: что внутри и зачем массу сначала готовят в кастрюле",
+        "Как устроены шоколадные шарики бразильского праздничного стола",
+        "Сгущёнка, кастрюля и посыпка: как разобраться в бразильском шоколадном десерте"
       ],
       "revisions": [
-        "Цвет древесины внутри ствола отделён от внешнего цвета коры и цветков.",
-        "Не дано обещание цветения к определённой дате; ботанические особенности отделены от состояния конкретного экземпляра.",
-        "Старое и используемое в актуальных университетских карточках научные имена приведены вместе.",
-        "Не предлагается определять дерево по одному признаку, царапать кору или собирать растения; исключены нормы торговли и медицинские утверждения."
+        "Убрано обобщение, что все рецепты обязательно содержат сгущённое молоко: добавлен проверенный вариант Brasil a Gosto.",
+        "Шесть часов охлаждения привязаны к конкретной версии с полугорьким шоколадом; универсальное время не назначается.",
+        "Формат для ложки отделён от массы для формования; не предлагается считать любую мягкую массу неудачной.",
+        "Не включены спорные советы о сроках хранения, замене ингредиентов наугад и обещания дохода от продажи десерта."
       ],
-      "fact_check": "Прочитаны все 114 статей, три исходных JSON и архивы: отдельной темы пау-бразил нет. Открыты университетские страницы USP и UFMG; связь с названием страны дополнительно сверена по индексируемой первичной странице Национального музея UFRJ. Прямое открытие последней недоступно инструменту. Два местных примера — образовательные ботанические карточки USP и UFMG; не обещаны посещение, доступ и цветение конкретного экземпляра."
+      "fact_check": "Прочитаны все 115 статей, три исходных JSON и архивы: тема бригадейро отсутствует. Открыты четыре первоисточника; подробно проверены составы и этапы приготовления. Местные примеры: рецепт Brasil a Gosto с молоком и желтками, бразильские версии Nestlé со сгущённым молоком, шоколадом и для ложки. Нет вымышленного личного опыта, медицинских обещаний или утверждений о единой оригинальной формуле."
     },
     "image_prompts": [
-      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One independent photorealistic botanical editorial photograph, landscape 16:9, 1600x900. Accurate Brazilwood Paubrasilia echinata (Caesalpinia echinata), realistic scale and natural daylight. Generic cultivated botanical-garden scene, not a record of a named tree, site or date. No text, labels, logos, people or buildings. A medium mature living Brazilwood tree with a branching grey-brown trunk, broad rounded green canopy of bipinnate leaves composed of small oval leaflets, seen fully in a quiet planted garden with simple grass and other ordinary green trees. Natural irregular crown, no giant emergent rainforest form, no orange-red bark painted all over, no red flowers.",
-      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One independent photorealistic botanical editorial photograph, landscape 16:9, 1600x900. Accurate Brazilwood Paubrasilia echinata (Caesalpinia echinata), realistic scale and natural daylight. Generic cultivated botanical-garden scene, not a record of a named tree, site or date. No text, labels, logos, people or buildings. Detailed photograph of one complete living bipinnate Brazilwood leaf attached to a twig: a main central rachis with about five pairs of secondary axes, each bearing several pairs of small glossy oval green leaflets. Clearly show the branching hierarchy and paired leaflets, delicate realistic plant structure. Neutral softly blurred green background, no fruit, flowers or specimen labels.",
-      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One independent photorealistic botanical editorial photograph, landscape 16:9, 1600x900. Accurate Brazilwood Paubrasilia echinata (Caesalpinia echinata), realistic scale and natural daylight. Generic cultivated botanical-garden scene, not a record of a named tree, site or date. No text, labels, logos, people or buildings. Close-up of a single Brazilwood flower on a leafy branch, shallow depth of field. Exactly five petals total: four yellow petals and one smaller central modified petal with a conspicuous dark red-orange patch. Fine natural stamens. Nearby closed flower buds, green bipinnate foliage softly blurred. Botanical macro photo, not hibiscus, not an orchid, no extra rings of petals.",
-      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One independent photorealistic botanical editorial photograph, landscape 16:9, 1600x900. Accurate Brazilwood Paubrasilia echinata (Caesalpinia echinata), realistic scale and natural daylight. Generic cultivated botanical-garden scene, not a record of a named tree, site or date. No text, labels, logos, people or buildings. Close-up of a living grey-brown Brazilwood branch with short firm woody conical prickles emerging from the bark, and a small piece of healthy green bipinnate foliage. Natural modest prickle density, no huge exaggerated fantasy spikes, no roses, no cut branch, no injury to tree. Soft green garden background."
+      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One photorealistic editorial food photograph, landscape 16:9, 1600x900. Generic modest home kitchen and natural soft window daylight, believable textures and scale. No text, brand labels, logos, people or hands. Not a documentary photo of a named confectioner or actual branded recipe. A small plain ceramic plate holding five traditional Brazilian brigadeiro chocolate fudge balls, about 2.5 cm wide, each coated all over with tiny dark chocolate rod-shaped sprinkles, each in an individual small fluted brown paper sweet cup. Close three-quarter angle on a pale wood table, soft kitchen background. Not cake pops, no sticks, no hard glossy chocolate shells.",
+      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One photorealistic editorial food photograph, landscape 16:9, 1600x900. Generic modest home kitchen and natural soft window daylight, believable textures and scale. No text, brand labels, logos, people or hands. Not a documentary photo of a named confectioner or actual branded recipe. One coherent ingredient still life on a kitchen counter: an open completely unlabelled metal can containing thick pale sweetened condensed milk, a small ceramic bowl with brown cocoa or chocolate powder, and a small plain plate with a modest piece of pale butter. A simple stainless steel spoon beside can. Natural cooking preparation, no ingredient typography, no packaging logos, no eggs, not a collage.",
+      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One photorealistic editorial food photograph, landscape 16:9, 1600x900. Generic modest home kitchen and natural soft window daylight, believable textures and scale. No text, brand labels, logos, people or hands. Not a documentary photo of a named confectioner or actual branded recipe. Close view of a small unbranded stainless steel saucepan on a home stove containing thick glossy dark chocolate brigadeiro fudge mixture. A wooden spatula resting against the side has drawn a visible path through the thick mixture revealing a narrow strip of pan base, mixture holds softly around it, natural subtle steam. Physically plausible single spatula, no extra utensils or hands, not a soupy liquid.",
+      "ONE IMAGE = ONE DESIGN. NO COLLAGE. NO GRID. NO CONTACT SHEET. NO SPLIT SCREEN. One photorealistic editorial food photograph, landscape 16:9, 1600x900. Generic modest home kitchen and natural soft window daylight, believable textures and scale. No text, brand labels, logos, people or hands. Not a documentary photo of a named confectioner or actual branded recipe. One small clear glass dessert cup with soft glossy chocolate brigadeiro cream meant to be eaten with a spoon, topped with a few tiny chocolate sprinkles. A simple stainless steel teaspoon rests on a small saucer beside the cup. Quiet home table, close three-quarter view, thick spoonable texture rather than rolled balls, no huge whipped cream towers, no berries, no text."
     ],
-    "image_provenance": "Four independent ImageGen botanical illustrations, each visually inspected separately; generic cultivated scenes, not documentary records of a named tree, site, event or date."
+    "image_provenance": "Four independent ImageGen food illustrations, each visually inspected separately; generic home kitchen scenes, not documentary records of a named confectioner, actual branded recipe, site or date."
   }
 ]

@@ -1,11 +1,16 @@
 {
-  "checked_at": "2027-01-01T11:59:58.085902+00:00",
-  "items": 116,
-  "images": 465,
+  "checked_at": "2027-01-01T21:00:01.772042+00:00",
+  "items": 117,
+  "images": 469,
   "recent_items": 40,
-  "unique_guids": 116,
+  "unique_guids": 117,
   "live_resources_checked": 0,
   "articles": [
+    {
+      "url": "https://sfusioncorporate-eng.github.io/articles/shokoladnye-shariki-braziliya-brigadeiro/",
+      "characters": 5733,
+      "images": 4
+    },
     {
       "url": "https://sfusioncorporate-eng.github.io/articles/derevo-imya-brazilii-pau-brasil/",
       "characters": 5922,
